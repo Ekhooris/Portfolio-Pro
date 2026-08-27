@@ -1,0 +1,453 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style/index.css">
+    <title>Portfolio | Marie-Dominique Dzalamou</title>
+</head>
+<body>
+
+    <header>
+        <nav class="nav-menu">
+            <a href="#Accueil"><button>Accueil</button></a>
+            <a href="#Profil"><button>Profil</button></a>
+            <a href="#bts_sio"><button>BTS SIO</button></a>
+            <a href="#compétences"><button>Compétences</button></a>
+            <a href="#stage"><button>Stage</button></a>
+            <a href="#projet"><button>Projets</button></a>
+            <a href="#certifications"><button>Certifications & Labs</button></a>
+            <a href="#contact"><button>Contact</button></a>
+        </nav>
+    </header>
+
+    <!-- SECTION ACCUEIL : hero avec sous-titre, nom, séparateur et texte animé -->
+    <div id="Accueil" class="nom_présentation">
+        <!-- Sous-titre discret au-dessus du nom -->
+        <p class="hero-subtitle">BTS SIO · Option SLAM | Développeuse Web & Sécurité Applicative</p>
+        <!-- Nom principal -->
+        <h1 class="hero-name">Dzalamou Marie-Dominique</h1>
+        <!-- Petit trait décoratif -->
+        <div class="hero-divider"></div>
+        <!-- Zone du texte animé machine à écrire -->
+        <div class="typewriter-wrap">
+            <span id="typed-text"></span>
+            <span class="cursor"></span>
+        </div>
+    </div>
+
+<div id="Profil" class="Profil">
+    <h1>Profil</h1>
+    <div class="profil-layout">
+        <!-- Photo de profil en cercle -->
+        <div class="profil-img-wrap">
+            <img src="image/Photo CV.png" alt="Marie-Dominique Dzalamou" class="profil-img"/>
+        </div>
+        <!-- Texte de présentation -->
+        <p id="texte_profil">
+            Je suis DZALAMOU Marie-Dominique, une étudiante en BTS SIO option SLAM en formation à l'École Nationale de Commerce Bessières. 
+            <br><br>
+            Lors de ma formation, j'ai développé un fort attrait pour le développement d'applications web et les bonnes pratiques de sécurité applicative (AppSec), d'où mon choix de l'option SLAM.
+        </p>
+    </div>
+</div>
+
+    <div id="bts_sio" class="bts_sio">
+        <h1>Présentation BTS SIO</h1>
+        <p id="t_bts_sio">
+            Le BTS SIO (Services Informatiques aux Organisations) est une formation recherchée par les entreprises commerciales et industrielles du secteur concurrentiel ou du secteur public.
+            L'orientation (développement ou réseau) se fait en fin de premier semestre de la première année. Ainsi, au début du second semestre de première année, les étudiants sont orientés suivant leurs vœux soit :
+            <br><br>
+            Vers le Parcours SLAM : Solutions Logicielles et Applications Métiers.
+            <br>
+            Vers le Parcours SISR : Solutions d'Infrastructure, Systèmes et Réseaux.
+            <br><br>
+            En ce qui concerne la durée de stage, il est de 10 semaines comptabilisées sur le temps des cours. Des semaines supplémentaires de stage peuvent venir consolider la formation.
+        </p>
+    </div>
+
+    <div id="compétences" class="compétences">
+        <h1>Compétences informatiques</h1>
+
+        <div class="comp-layout" id="comp-layout">
+
+            <!-- COLONNE 1 : CV -->
+            <div class="cv-side">
+                <a href="CV_stage_BTS_SIO_Dzalamou_Marie-Dominique.pdf" target="_blank" class="cv-thumb-wrap" title="Voir mon CV">
+                    <img src="CV_stage_BTS_SIO_Dzalamou_Marie-Dominique.jpg" alt="CV Marie-Dominique Dzalamou" class="cv-img"/>
+                    <div class="cv-overlay">
+                        <span class="cv-overlay-icon">👁️</span>
+                        <span class="cv-overlay-text">Voir le CV</span>
+                    </div>
+                </a>
+                <p class="cv-label">CV — Marie-Dominique Dzalamou</p>
+                <a href="CV_stage_BTS_SIO_Dzalamou_Marie-Dominique.pdf" download class="cv-btn">⬇ Télécharger</a>
+            </div>
+
+            <!-- COLONNE 2 : badges filtrables -->
+            <div class="skills-side">
+                <div class="filters">
+                    <button class="filter-btn active" onclick="filterSkills('all', this)">Toutes</button>
+                    <button class="filter-btn" onclick="filterSkills('dev', this)">Développement</button>
+                    <button class="filter-btn" onclick="filterSkills('bdd', this)">Base de données</button>
+                    <button class="filter-btn" onclick="filterSkills('tools', this)">Outils</button>
+                    <button class="filter-btn" onclick="filterSkills('sec', this)">Réseau & Sécurité</button>
+                </div>
+
+                <div class="cat-block" id="cat-dev">
+                    <p class="cat-label">💻 Développement</p>
+                    <div class="badges">
+                        <span class="badge b-dev" onclick="openSkillDetail('PHP')">PHP</span>
+                        <span class="badge b-dev" onclick="openSkillDetail('Java')">Java</span>
+                        <span class="badge b-dev" onclick="openSkillDetail('Python')">Python</span>
+                        <span class="badge b-dev" onclick="openSkillDetail('JavaScript')">JavaScript</span>
+                        <span class="badge b-dev" onclick="openSkillDetail('HTML / CSS')">HTML / CSS</span>
+                    </div>
+                </div>
+
+                <div class="cat-block" id="cat-bdd">
+                    <p class="cat-label">🗄️ Base de données</p>
+                    <div class="badges">
+                        <span class="badge b-bdd" onclick="openSkillDetail('MySQL')">MySQL</span>
+                    </div>
+                </div>
+
+                <div class="cat-block" id="cat-tools">
+                    <p class="cat-label">🛠️ Environnement & Outils</p>
+                    <div class="badges">
+                        <span class="badge b-tools" onclick="openSkillDetail('VS Code')">VS Code</span>
+                        <span class="badge b-tools" onclick="openSkillDetail('PHPStorm')">PHPStorm</span>
+                        <span class="badge b-tools" onclick="openSkillDetail('Eclipse')">Eclipse</span>
+                        <span class="badge b-tools" onclick="openSkillDetail('Git / GitHub')">Git / GitHub</span>
+                        <span class="badge b-tools" onclick="openSkillDetail('Laragon')">Laragon</span>
+                    </div>
+                </div>
+
+                <div class="cat-block" id="cat-sec">
+                    <p class="cat-label">🛡️ Réseau & Sécurité</p>
+                    <div class="badges">
+                        <span class="badge b-sec" onclick="openSkillDetail('Cisco Packet Tracer')">Cisco Packet Tracer</span>
+                        <span class="badge b-sec" onclick="openSkillDetail('BurpSuite')">BurpSuite</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- COLONNE 3 : panneau détail compétence -->
+            <div class="skill-detail" id="skill-detail">
+                <button class="skill-detail-close" onclick="closeSkillDetail()">✕</button>
+                <h3 id="skill-detail-name"></h3>
+                <div class="skill-detail-block">
+                    <p class="skill-detail-label">🎯 Niveau de maîtrise</p>
+                    <p id="skill-detail-niveau"></p>
+                </div>
+                <div class="skill-detail-block">
+                    <p class="skill-detail-label">✅ Ce que je sais faire</p>
+                    <p id="skill-detail-savoir"></p>
+                </div>
+                <div class="skill-detail-block">
+                    <p class="skill-detail-label">📚 Contexte</p>
+                    <p id="skill-detail-contexte"></p>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <div id="stage" class="stage">
+        <h1>Stage</h1>
+
+        <div class="stage-card">
+
+            <!-- EN-TÊTE : poste, entreprise, lieu, dates -->
+            <div class="stage-header">
+                <div class="stage-header-main">
+                    <h2 class="stage-poste">Développeuse Web / Application</h2>
+                    <p class="stage-entreprise">École Nationale de Commerce (ENC Bessières)</p>
+                </div>
+                <div class="stage-header-meta">
+                    <span class="stage-meta-item">📍 Paris 17</span>
+                    <span class="stage-meta-item">📅 Du 11/05/2026 au 12/06/2026 · 5 semaines</span>
+                </div>
+            </div>
+
+            <div class="stage-divider"></div>
+
+            <!-- PRÉSENTATION DE L'ENTREPRISE -->
+            <div class="stage-section">
+                <h3 class="stage-section-title">Présentation de l'entreprise</h3>
+                <p class="stage-text">
+                    L'École Nationale de Commerce (ENC Bessières) est un Établissement Public Local d'Enseignement (EPLE) situé à Paris. Accueillant près de 2 000 étudiants dans les domaines du tertiaire et de l'informatique, l'établissement gère de manière autonome ses outils informatiques et administratifs internes.
+                </p>
+            </div>
+
+            <!-- MISSIONS & RÉALISATIONS -->
+            <div class="stage-section">
+                <h3 class="stage-section-title">Missions & Réalisations</h3>
+                <ul class="stage-missions">
+
+                    <li class="stage-mission-item">
+                        <div class="stage-mission-header">
+                            <span class="stage-mission-title">Génération de l'attestation d'inscription</span>
+                            <button class="stage-mission-btn" onclick="toggleMission(this)">+ Détail</button>
+                        </div>
+                        <p class="stage-mission-desc" style="display:none;">
+                            Conception et automatisation de l'édition d'attestations d'inscription au format PDF personnalisées à l'aide de la librairie DomPDF, injection des données d'inscription via SQL et respect de la charte graphique.
+                        </p>
+                    </li>
+
+                    <li class="stage-mission-item">
+                        <div class="stage-mission-header">
+                            <span class="stage-mission-title">Envoi automatique de l'attestation</span>
+                            <button class="stage-mission-btn" onclick="toggleMission(this)">+ Détail</button>
+                        </div>
+                        <p class="stage-mission-desc" style="display:none;">
+                            Mise en place de l'envoi automatique de l'attestation par e-mail après confirmation d'inscription via PHPMailer et protocole SMTP, puis validation de la délivrabilité avec Mailtrap.
+                        </p>
+                    </li>
+
+                    <li class="stage-mission-item">
+                        <div class="stage-mission-header">
+                            <span class="stage-mission-title">Gestion des accès & suivi des dossiers</span>
+                            <button class="stage-mission-btn" onclick="toggleMission(this)">+ Détail</button>
+                        </div>
+                        <p class="stage-mission-desc" style="display:none;">
+                            Création d'accès individuels pour les membres de l'administration (CPE) afin de remplacer le compte commun, ajout d'une table d'administration en BDD et correction d'un bug d'export (date de naissance manquante).
+                        </p>
+                    </li>
+
+                    <li class="stage-mission-item">
+                        <div class="stage-mission-header">
+                            <span class="stage-mission-title">Intégration dans l'architecture MVC existante</span>
+                            <button class="stage-mission-btn" onclick="toggleMission(this)">+ Détail</button>
+                        </div>
+                        <p class="stage-mission-desc" style="display:none;">
+                            Adaptation et organisation de l'ensemble des fonctionnalités développées (attestation PDF, envoi de mail, requêtes SQL, routes) pour respecter le modèle MVC déjà présent sur l'application.
+                        </p>
+                    </li>
+
+                </ul>
+            </div>
+
+            <!-- ENVIRONNEMENT TECHNIQUE -->
+            <div class="stage-section">
+                <h3 class="stage-section-title">Environnement technique</h3>
+                <div class="stage-stack">
+                    <span class="stage-badge b-dev">PHP</span>
+                    <span class="stage-badge b-dev">HTML / CSS / JavaScript</span>
+                    
+                    <span class="stage-badge b-bdd">MySQL</span>
+                    <span class="stage-badge b-tools">Git</span>
+                    <span class="stage-badge b-tools">VS Code</span>
+                    <span class="stage-badge b-tools">MVC</span>
+                </div>
+            </div>
+
+            <!-- BOUTON RAPPORT DE STAGE -->
+            <div class="stage-section">
+                <a href="pdf/Rapport de stage.pdf" download target="_blank" class="stage-rapport-btn">
+                    ⬇ Consulter le rapport de stage (PDF)
+                </a>
+            </div>
+
+        </div>
+    </div>
+
+    <div id="projet" class="projet">
+        <h1>Projets</h1>
+        <p>Découvre mes projets scolaires, professionnels et personnels.</p>
+
+        <!-- Boutons catégories → redirigent vers projets.html avec filtre -->
+        <div class="projet-cats">
+            <a href="projets.html?cat=scolaire" class="projet-cat-btn">
+                <span class="projet-cat-icon">🎓</span>
+                <span class="projet-cat-label">Projets scolaires</span>
+                <span class="projet-cat-sub">Réalisés en formation</span>
+            </a>
+            <a href="projets.html?cat=professionnel" class="projet-cat-btn">
+                <span class="projet-cat-icon">💼</span>
+                <span class="projet-cat-label">Projets professionnels</span>
+                <span class="projet-cat-sub">En contexte de stage</span>
+            </a>
+            <a href="projets.html?cat=personnel" class="projet-cat-btn">
+                <span class="projet-cat-icon">🌱</span>
+                <span class="projet-cat-label">Projets personnels</span>
+                <span class="projet-cat-sub">Par passion et curiosité</span>
+            </a>
+        </div>
+
+        <!-- Lien pour voir tous les projets -->
+        <a href="projets.html" class="projet-voir-tous">Voir tous les projets →</a>
+    </div>
+
+    <div id="certifications" class="certifications">
+        <h1>Certifications & Labs</h1>
+
+        <!-- LE CARROUSEL -->
+        <div class="carrousel-wrapper">
+            <button class="carrousel-arrow left" onclick="scrollCarrousel(-1)">&#8592;</button>
+            <div class="carrousel-track-container" id="carrousel">
+                <div class="carrousel-track" id="carrousel-track">
+
+                    <!-- CARTE 1 -->
+                    <div class="cert-card" onclick="openDetail(0)">
+                        <div class="cert-icon"><img src="image/Python.png" alt="Cisco"/></div>
+                        <p class="cert-org">Cisco</p>
+                        <p class="cert-title">Python Essentials</p>
+                        <p class="cert-date">2026</p>
+                    </div>
+
+                    <!-- CARTE 2 -->
+                    <div class="cert-card" onclick="openDetail(1)">
+                        <div class="cert-icon"><img src="image/Anssi.png" alt="ANSSI"/></div>
+                        <p class="cert-org">ANSSI</p>
+                        <p class="cert-title">SecNumAcadémie</p>
+                        <p class="cert-date">2025</p>
+                    </div>
+
+                    <!-- CARTE 3 — placeholder -->
+                    <div class="cert-card" onclick="openDetail(2)">
+                        <div class="cert-icon"><img src="image/Pix.png" alt="ANSSI"/></div>
+                        <p class="cert-org">PIX</p>
+                        <p class="cert-title">PIX</p>
+                        <p class="cert-date">2026</p>
+                    </div>
+
+                    <!-- CARTE 4 — placeholder -->
+                    <div class="cert-card" onclick="openDetail(3)">
+                        <div class="cert-icon"><img src="image/PortSwigger.png" alt="ANSSI"/></div>
+                        <p class="cert-org">PortSwigger Academy</p>
+                        <p class="cert-title">PortSwigger</p>
+                        <p class="cert-date">2026</p>
+                    </div>
+
+                    <!-- CARTE 5 — placeholder -->
+                    <div class="cert-card" onclick="openDetail(4)">
+                        <div class="cert-icon"><img src="image/ebios.png" alt="ANSSI"/></div>
+                        <p class="cert-org">ANSSI</p>
+                        <p class="cert-title">Ebios Risk Manager
+                        </p>
+                        <p class="cert-date">2026</p>
+                    </div>
+
+                </div>
+            </div>
+            <button class="carrousel-arrow right" onclick="scrollCarrousel(1)">&#8594;</button>
+        </div>
+
+        <!-- PANNEAU DÉTAIL : apparaît en dessous au clic sur une carte -->
+        <div class="cert-detail" id="cert-detail">
+            <!-- COLONNE GAUCHE : miniature de la certification cliquable -->
+            <div class="cert-detail-img-side">
+                <img id="detail-img" src="" alt="Certificat" class="cert-detail-img" onclick="zoomImg(this.src)"/>
+            </div>
+            <!-- COLONNE DROITE : logo + descriptif + bouton -->
+            <div class="cert-detail-content">
+                <div class="cert-detail-header">
+                    <span id="detail-icon"></span>
+                    <div>
+                        <p id="detail-org"></p>
+                        <h2 id="detail-title"></h2>
+                    </div>
+                </div>
+                <p id="detail-desc"></p>
+                <a id="detail-link" href="#" target="_blank" class="cert-detail-link">Voir le justificatif →</a>
+            </div>
+            <!-- Bouton pour fermer le panneau -->
+            <button class="cert-detail-close" onclick="closeDetail()">✕</button>
+        </div>
+
+    </div>
+
+
+    <div id="contact" class="contact">
+        <h1>Contact</h1>
+
+        <div class="contact-layout">
+
+            <!-- COLONNE GAUCHE : coordonnées -->
+            <div class="contact-infos">
+                <h2>Mes coordonnées</h2>
+
+                <!-- Email -->
+                <div class="contact-item">
+                    <span class="contact-icon">📧</span>
+                    <span>dzalamou.marie.dominique@outlook.fr</span>
+                </div>
+
+                <!-- Téléphone -->
+                <div class="contact-item">
+                    <span class="contact-icon">📞</span>
+                    <span>06 14 48 32 88</span>
+                </div>
+
+                <!-- Localisation -->
+                <div class="contact-item">
+                    <span class="contact-icon">📍</span>
+                    <span>La Courneuve, Île-de-France</span>
+                </div>
+
+                <!-- Réseaux sociaux -->
+                <div class="contact-reseaux">
+                    <a href="https://www.linkedin.com/in/marie-dominique-dzalamou-50ba483a0/" target="_blank" class="contact-reseau-btn">
+                        <img src="image/linkedin.png" alt="LinkedIn"/>
+                        LinkedIn
+                    </a>
+                    <a href="https://github.com/Ekhooris" target="_blank" class="contact-reseau-btn">
+                        <img src="image/github.png" alt="GitHub"/>
+                        GitHub
+                    </a>
+                </div>
+
+                <!-- Carte OpenStreetMap -->
+                <div class="contact-map">
+                    <iframe
+                        src="https://www.openstreetmap.org/export/embed.html?bbox=2.37,48.91,2.42,48.94&layer=mapnik&marker=48.926,2.395"
+                        width="100%"
+                        height="200"
+                        style="border: none; border-radius: 12px;"
+                        loading="lazy"
+                        title="Localisation La Courneuve">
+                    </iframe>
+                </div>
+            </div>
+
+            <!-- COLONNE DROITE : formulaire -->
+            <div class="contact-form-side">
+                <h2>Envoyer un message</h2>
+
+                <form class="contact-form" action="https://formspree.io/f/meajbjjk" method="POST">
+
+                    <!-- Nom -->
+                    <div class="form-group">
+                        <label for="nom">Nom</label>
+                        <input type="text" id="nom" name="nom" placeholder="Votre nom" required/>
+                    </div>
+
+                    <!-- Email -->
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" name="email" placeholder="votre@email.com" required/>
+                    </div>
+
+                    <!-- Message -->
+                    <div class="form-group">
+                        <label for="message">Message</label>
+                        <textarea id="message" name="message" rows="6" placeholder="Votre message..." required></textarea>
+                    </div>
+
+                    <!-- Bouton envoi -->
+                    <button type="submit" class="form-submit">Envoyer →</button>
+
+                </form>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- Fichier JS externe (machine à écrire + filtres compétences) -->
+    <script src="script.js"></script>
+
+    <canvas id="solarpunk-bg"></canvas>
+
+</body>
+</html>

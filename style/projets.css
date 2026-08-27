@@ -1,0 +1,324 @@
+/* ============================================
+   PROJETS.CSS — Pages projets
+   Thème : Solarpunk (sable + vert forêt)
+   ============================================ */
+
+/* Corps des pages projets */
+.page-projets {
+    align-items: flex-start;
+    padding-top: 20px;
+}
+
+/* Zone principale */
+.projets-main,
+.projet-detail-main {
+    width: 100%;
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 2rem 20px 4rem;
+    box-sizing: border-box;
+}
+
+/* Bouton retour */
+.projets-retour {
+    display: inline-block;
+    font-size: 13px;
+    color: #4f6d7a;
+    text-decoration: none;
+    margin-bottom: 1.5rem;
+    transition: color 0.2s;
+}
+.projets-retour:hover { color: #1b4332; }
+
+/* En-tête de la page projets */
+.projets-header {
+    margin-bottom: 2rem;
+}
+.projets-header h1 {
+    margin: 0.5rem 0;
+}
+.projets-header p {
+    color: #4f6d7a;
+    font-size: 1rem;
+    margin: 0;
+}
+
+/* Filtres */
+.projets-filters {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+    margin-bottom: 2rem;
+}
+
+.projets-filter-btn {
+    font-size: 13px;
+    padding: 7px 18px;
+    border-radius: 20px;
+    border: 1px solid #40916c;
+    background: transparent;
+    color: #1b4332;
+    cursor: pointer;
+    transition: 0.2s;
+    font-family: inherit;
+}
+.projets-filter-btn:hover:not(.active) { background: #d8f3dc; }
+.projets-filter-btn.active {
+    background: #1b4332;
+    color: #d8f3dc;
+    border-color: #1b4332;
+}
+
+/* Grille 3 colonnes */
+.projets-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.5rem;
+}
+
+/* Vignette projet */
+.projet-card {
+    display: flex;
+    flex-direction: column;
+    background: rgba(27, 67, 50, 0.03);
+    border: 1px solid rgba(27, 67, 50, 0.12);
+    border-radius: 16px;
+    overflow: hidden;
+    text-decoration: none;
+    transition: all 0.25s ease;
+    animation: fadeUp 0.3s ease both;
+}
+.projet-card:hover {
+    transform: translateY(-4px);
+    border-color: #40916c;
+    box-shadow: 0 8px 24px rgba(27, 67, 50, 0.1);
+}
+
+/* Zone image de la vignette */
+.projet-card-img {
+    position: relative;
+    width: 100%;
+    aspect-ratio: 16/9;
+    background: #d8f3dc;
+    overflow: hidden;
+}
+.projet-card-img img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* Quand pas d'image : fond vert avec motif */
+.projet-card-img.no-img {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 2rem;
+    color: rgba(27, 67, 50, 0.2);
+}
+.projet-card-img.no-img::after {
+    content: "🌿";
+    font-size: 2.5rem;
+}
+
+/* Badge catégorie sur l'image */
+.projet-card-cat {
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    font-size: 11px;
+    font-weight: 600;
+    background: rgba(230, 223, 211, 0.92);
+    color: #1b4332;
+    padding: 3px 10px;
+    border-radius: 20px;
+}
+
+/* Infos sous l'image */
+.projet-card-info {
+    padding: 14px 16px;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    flex: 1;
+}
+.projet-card-info h3 {
+    font-size: 15px;
+    font-weight: 600;
+    color: #1b4332;
+    margin: 0;
+}
+.projet-card-info p {
+    font-size: 12px;
+    color: #4f6d7a;
+    margin: 0;
+    line-height: 1.5;
+    max-width: none;
+}
+
+/* Tags technos sur la vignette */
+.projet-card-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 4px;
+    margin-top: 4px;
+}
+.projet-card-tags span {
+    font-size: 11px;
+    padding: 2px 8px;
+    border-radius: 20px;
+    background: #eaf3de;
+    color: #1b4332;
+}
+
+
+/* --- PAGE DÉTAIL D'UN PROJET --- */
+
+.projet-detail-header {
+    margin-bottom: 1.5rem;
+}
+
+.projet-detail-cat {
+    font-size: 12px;
+    font-weight: 600;
+    color: #4f6d7a;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.projet-detail-header h1 {
+    margin: 8px 0;
+    font-size: 2rem;
+}
+
+/* Tags technos dans le header */
+.projet-detail-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    margin-top: 8px;
+}
+.projet-detail-tags span {
+    font-size: 12px;
+    padding: 4px 12px;
+    border-radius: 20px;
+    background: #eaf3de;
+    color: #1b4332;
+    font-weight: 500;
+}
+
+/* Image principale du projet */
+.projet-detail-img-wrap {
+    width: 100%;
+    border-radius: 16px;
+    overflow: hidden;
+    border: 1px solid rgba(27, 67, 50, 0.12);
+    margin-bottom: 2.5rem;
+    aspect-ratio: 16/9;
+    background: #d8f3dc;
+}
+.projet-detail-img-wrap.no-img::after {
+    content: "🌿";
+    font-size: 3rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100%;
+    color: rgba(27, 67, 50, 0.2);
+}
+.projet-detail-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* Layout : corps + aside */
+.projet-detail-content {
+    display: grid;
+    grid-template-columns: 1fr 280px;
+    gap: 3rem;
+    align-items: start;
+}
+
+/* Corps texte */
+.projet-detail-body h2 {
+    font-size: 1.1rem;
+    color: #1b4332;
+    margin: 1.5rem 0 0.5rem;
+    font-weight: 600;
+}
+.projet-detail-body h2:first-child { margin-top: 0; }
+.projet-detail-body p {
+    font-size: 14px;
+    color: #3d4744;
+    line-height: 1.7;
+    margin: 0;
+    max-width: none;
+}
+
+/* Liste de fonctionnalités */
+.projet-detail-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+.projet-detail-list li {
+    font-size: 14px;
+    color: #3d4744;
+    padding: 6px 12px;
+    background: rgba(27, 67, 50, 0.04);
+    border-left: 3px solid #40916c;
+    border-radius: 0 8px 8px 0;
+}
+
+/* Colonne latérale */
+.projet-detail-aside {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    background: rgba(27, 67, 50, 0.04);
+    border: 1px solid rgba(27, 67, 50, 0.12);
+    border-radius: 16px;
+    padding: 1.5rem;
+    position: sticky;
+    top: 90px; /* Reste visible au scroll sous le menu */
+}
+
+.projet-aside-block {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.projet-aside-label {
+    font-size: 11px;
+    font-weight: 600;
+    color: #4f6d7a;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin: 0;
+}
+
+.projet-aside-block p:last-child {
+    font-size: 13px;
+    color: #3d4744;
+    margin: 0;
+    max-width: none;
+}
+
+.projet-aside-link {
+    display: inline-block;
+    font-size: 13px;
+    color: #1b4332;
+    border: 1px solid #40916c;
+    padding: 8px 16px;
+    border-radius: 20px;
+    text-decoration: none;
+    text-align: center;
+    transition: 0.2s;
+    margin-top: 0.5rem;
+}
+.projet-aside-link:hover { background: #d8f3dc; }

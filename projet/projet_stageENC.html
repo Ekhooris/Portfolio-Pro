@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../style/projets.css">
+    <link rel="stylesheet" href="../style/index.css">
+    <title>Application d'inscription ENC (stage BTS SIO) | Marie-Dominique Dzalamou</title>
+</head>
+<body class="page-projets">
+
+
+    <main class="projet-detail-main">
+
+        <!-- Bouton retour -->
+        <a href="../projets.html" class="projets-retour">← Retour aux projets</a>
+
+        <!-- En-tête du projet -->
+        <div class="projet-detail-header">
+            <span class="projet-detail-cat">💼 Professionnel</span>
+            <h1>Nom du projet</h1>
+            <div class="projet-detail-tags">
+                <span>PHP</span>
+                <span>Python</span>
+                <span>MySQL</span>
+                <span>HTML / CSS</span>
+            </div>
+        </div>
+
+        <!-- Image de présentation -->
+        <div class="projet-detail-img-wrap">
+            <img src="../image/stage_enc1.png" alt="Aperçu du projet" class="projet-detail-img"
+                 onerror="this.parentElement.classList.add('no-img')"/>
+        </div>
+
+        <!-- Contenu du projet -->
+        <div class="projet-detail-content">
+
+            <!-- Colonne principale -->
+            <div class="projet-detail-body">
+                <h2>Présentation</h2>
+                <p>Ce projet a été réalisé durant mon stage de première année au sein de l'École Nationale de Commerce. L'objectif était d'optimiser et d'améliorer l'application web d'inscription des futurs étudiants via Parcoursup, afin de centraliser les démarches et de faciliter le travail de suivi et de validation des dossiers pour l'équipe administrative et la direction.</p>
+                <h2>Fonctionnalités</h2>
+                <ul class="projet-detail-list">
+                    <li>Génération automatique d'attestations PDF (DomPDF) : Conception et édition dynamique d'une attestation d'inscription au format PDF post-paiement, injectant les données de l'étudiant via SQL et intégrant la charte graphique de l'établissement.</li>
+                    <li>Gestion des accès & suivi au Tableau de Bord : Création d'accès individuels sécurisés en BDD (table d'administration) pour l'équipe administrative afin de remplacer le compte commun et de suivre l'état des dossiers.</li>
+                    <li>Envoi automatique de mails & Refonte MVC : Mettre en place l'envoi automatique de l'attestation par e-mail via PHPMailer (SMTP), et restructuration complète des scripts développés pour respecter l'architecture MVC existante.</li>
+                </ul>
+
+                <h2>Ce que j'ai appris</h2>
+                <p>Ce stage m'a permis de travailler sur une vraie application métier en intégrant mes développements dans une architecture MVC existante. J'ai renforcé mes compétences en PHP et SQL, appris à manipuler des bibliothèques externes (DomPDF, PHPMailer) et appris à répondre concrètement aux besoins exprimés par des utilisateurs finaux tout en travaillant en équipe.</p>            </div>
+
+            <!-- Colonne latérale -->
+            <aside class="projet-detail-aside">
+                <div class="projet-aside-block">
+                    <p class="projet-aside-label">📅 Période</p>
+                    <p>Mai - Juin 2026</p>
+                </div>
+                <div class="projet-aside-block">
+                    <p class="projet-aside-label">👥 Contexte</p>
+                    <p>Projet professionnel — BTS SIO</p>
+                </div>
+                <div class="projet-aside-block">
+                    <p class="projet-aside-label">🛠️ Technologies</p>
+                    <div class="projet-detail-tags">
+                        <span>PHP</span>
+                        <span>Python</span>
+                        <span>MySQL</span>
+                        <span>HTML / CSS / JavaScript</span>
+                    </div>
+                </div>
+                <!-- Lien GitHub ou doc si applicable -->
+                <!--<a href="#" target="_blank" class="projet-aside-link">Voir le code →</a>-->
+            </aside>
+
+        </div>
+
+    </main>
+
+</body>
+</html>

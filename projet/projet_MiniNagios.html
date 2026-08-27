@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../style/projets.css">
+    <link rel="stylesheet" href="../style/index.css">
+    <title>MiniNagios | Marie-Dominique Dzalamou</title>
+</head>
+<body class="page-projets">
+
+
+    <main class="projet-detail-main">
+
+        <!-- Bouton retour -->
+        <a href="../projets.html" class="projets-retour">← Retour aux projets</a>
+
+        <!-- En-tête du projet -->
+        <div class="projet-detail-header">
+            <span class="projet-detail-cat">🎓 Scolaire</span>
+            <h1>Mini Nagios - Application de supervision</h1>
+            <div class="projet-detail-tags">
+                <span>PHP</span>
+                <span>MySQL</span>
+                <span>HTML / CSS</span>
+            </div>
+        </div>
+
+        <!-- Image de présentation -->
+        <div class="projet-detail-img-wrap">
+            <img src="../image/MiniNagios_3.png" alt="Aperçu du projet" class="projet-detail-img"
+                 onerror="this.parentElement.classList.add('no-img')"/>
+        </div>
+
+        <!-- Contenu du projet -->
+        <div class="projet-detail-content">
+
+            <!-- Colonne principale -->
+            <div class="projet-detail-body">
+                <h2>Présentation</h2>
+                <p>Ce projet a été conçu comme un entraînement complet à la Programmation Orientée Objet (POO) en PHP. L'objectif était de consolider les notions vues en cours (gestion de bases de données SQL, sécurité par chiffrement/hachage et création d'API) en les assemblant au sein d'une seule et même application de supervision d'équipements réseau inspirée de Nagios</p>
+
+                <h2>Fonctionnalités</h2>
+                <ul class="projet-detail-list">
+                    <li>Dashboard & Gestion des équipements : Centralisation du suivi dans un tableau de bord permettant d'ajouter, lister et supprimer des serveurs (IP, OS, date d'ajout) enregistrés en base MySQL.</li>
+                    <li>SAuthentification & Gestion des sessions : Sécurisation de l'accès au tableau de bord par un espace de connexion restreignant l'accès aux seuls utilisateurs autorisés.</li>
+                    <li>Sécurisation des données & Chiffrement : Protection des données sensibles via un service de chiffrement (CryptoService) et prévention des injections SQL grâce à l'utilisation de requêtes préparées avec PHP PDO.</li>
+                </ul>
+
+                <h2>Ce que j'ai appris</h2>
+                <p>Ce projet m'a permis de pratiquer la POO de manière concrète et de lier plusieurs concepts techniques majeurs au même endroit. J'y ai renforcé ma méthode de résolution de problèmes en m'appuyant sur l'entraide (professeur, camarades) et la documentation/IA pour déboguer. La suite logique pour moi est d'affiner l'architecture du code et de retravailler complètement l'UX/UI pour rendre l'application encore plus agréable à utiliser.</p>
+            </div>
+
+            <!-- Colonne latérale -->
+            <aside class="projet-detail-aside">
+                <div class="projet-aside-block">
+                    <p class="projet-aside-label">📅 Période</p>
+                    <p>Janvier - Avril 2026</p>
+                </div>
+                <div class="projet-aside-block">
+                    <p class="projet-aside-label">👥 Contexte</p>
+                    <p>Projet scolaire — BTS SIO</p>
+                </div>
+                <div class="projet-aside-block">
+                    <p class="projet-aside-label">🛠️ Technologies</p>
+                    <div class="projet-detail-tags">
+                        <span>PHP</span>
+                        <span>MySQL</span>
+                        <span>HTML / CSS / JavaScript</span>
+                        <span>Git/Github</span>
+                    </div>
+                </div>
+                <!-- Lien GitHub ou doc si applicable -->
+                <a href="#" target="_blank" class="projet-aside-link">Voir le code →</a>
+            </aside>
+
+        </div>
+
+    </main>
+
+</body>
+</html>

@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style/index.css">
+    <link rel="stylesheet" href="style/projets.css">
+    <title>Projets | Marie-Dominique Dzalamou</title>
+</head>
+<body class="page-projets">
+
+
+
+    <main class="projets-main">
+
+        <div class="projets-header">
+            <a href="index.html#Accueil" class="projets-retour">← Retour à la page d'acceuil</a>
+            <h1>Mes Projets</h1>
+            <p>Découvrez ci-dessous l'ensemble de mes réalisations scolaires, professionnelles et personnelles.</p>
+        </div>
+
+        <!-- Filtres par catégorie -->
+        <div class="projets-filters">
+            <button class="projets-filter-btn active" onclick="filtrerProjets('all', this)">Tous</button>
+            <button class="projets-filter-btn" onclick="filtrerProjets('scolaire', this)">🎓 Scolaires</button>
+            <button class="projets-filter-btn" onclick="filtrerProjets('professionnel', this)">💼 Professionnels</button>
+            <button class="projets-filter-btn" onclick="filtrerProjets('personnel', this)">🌱 Personnels</button>
+        </div>
+
+        <!-- Grille des projets (3 par ligne) -->
+        <div class="projets-grid" id="projets-grid">
+
+            <!-- PROJET 1 — scolaire -->
+            <a href="projet/projet_MiniNagios.html" class="projet-card" data-cat="scolaire">
+                <div class="projet-card-img">
+                    <img src="image/MiniNagios_3.png" alt="Projet 1" onerror="this.parentElement.classList.add('no-img')"/>
+                    <span class="projet-card-cat">🎓 Scolaire</span>
+                </div>
+                <div class="projet-card-info">
+                    <h3>Mini Nagios – Application de Monitoring & Supervision</h3>
+                    <p>Développement d'une solution de supervision réseau légère inspirée de Nagios, permettant la gestion, l'enregistrement et la surveillance d'un parc d'équipements / serveurs.</p>
+                    <div class="projet-card-tags">
+                        <span>PHP</span>
+                        <span>MySQL</span>
+                        <span>HTML/CSS</span>
+                    </div>
+                </div>
+            </a>
+
+            <!-- PROJET 2 — professionnel -->
+            <a href="projet/projet_stageENC.html" class="projet-card" data-cat="professionnel">
+                <div class="projet-card-img">
+                    <img src="image/stage_enc1.png" alt="Projet 2" onerror="this.parentElement.classList.add('no-img')"/>
+                    <span class="projet-card-cat">💼 Professionnel</span>
+                </div>
+                <div class="projet-card-info">
+                    <h3>Application d'inscription ENC (stage BTS SIO)</h3>
+                    <p>Application web de gestion des inscriptions : intégration du modèle MVC, génération d'attestations PDF (DomPDF) et envoi automatique d'e-mails (PHPMailer).</p>
+                    <div class="projet-card-tags">
+                        <span>PHP</span>
+                        <span>MySQL</span>
+                        <span>HTML/CSS</span>
+                        <span>Python</span>
+
+                    </div>
+                </div>
+            </a>
+
+            <!-- PROJET 4 — personnel -->
+            <a href="projet/projet_Portfolio.html" class="projet-card" data-cat="personnel">
+                <div class="projet-card-img">
+                    <img src="image/fond-accueil.gif" alt="Projet 3" onerror="this.parentElement.classList.add('no-img')"/>
+                    <span class="projet-card-cat">🌱 Personnel</span>
+                </div>
+                <div class="projet-card-info">
+                    <h3>Mon Portfolio</h3>
+                    <p>Conception d'un portfolio web interactif et responsive (HTML/CSS/JS) centralisant mes réalisations techniques et mes expériences professionnelles.</p>
+                    <div class="projet-card-tags">
+                        <span>HTML/CSS</span>
+                        <span>JavaScript</span>
+                    </div>
+                </div>
+            </a>
+
+            
+
+        </div>
+    </main>
+
+    <script>
+        /* Filtre les vignettes par catégorie */
+        function filtrerProjets(cat, btn) {
+            document.querySelectorAll('.projets-filter-btn').forEach(b => b.classList.remove('active'));
+            btn.classList.add('active');
+
+            document.querySelectorAll('.projet-card').forEach(card => {
+                if (cat === 'all' || card.dataset.cat === cat) {
+                    card.style.display = 'flex';
+                    card.style.animation = 'none';
+                    card.offsetHeight;
+                    card.style.animation = 'fadeUp 0.3s ease both';
+                } else {
+                    card.style.display = 'none';
+                }
+            });
+        }
+
+        /* Lit le paramètre ?cat= dans l'URL et applique le filtre au chargement */
+        window.addEventListener('DOMContentLoaded', () => {
+            const params = new URLSearchParams(window.location.search);
+            const cat = params.get('cat');
+            if (cat) {
+                const btn = document.querySelector(`.projets-filter-btn[onclick*="${cat}"]`);
+                if (btn) filtrerProjets(cat, btn);
+            }
+        });
+    </script>
+
+</body>
+</html>
