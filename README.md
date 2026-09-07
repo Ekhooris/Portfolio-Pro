@@ -4,7 +4,7 @@
 
 Bienvenue sur le dépôt de mon portfolio professionnel en ligne. Ce site vitrine centralise mes réalisations techniques, mes projets scolaires et professionnels, ainsi que mon parcours académique et mes compétences.
 
-🔗 **Consulter le site en ligne :** [https://ekhooris.github.io/Portfolio/](https://ekhooris.github.io/Portfolio/) *(Remplacer avec ton lien GitHub Pages final)*
+🔗 **Consulter le site en ligne :** [https://ekhooris.github.io/Portfolio/](https://ekhooris.github.io/Portfolio-Pro/) *(Remplacer avec ton lien GitHub Pages final)*
 
 ---
 
