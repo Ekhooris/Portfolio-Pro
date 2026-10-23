@@ -1137,3 +1137,198 @@ p {
   z-index: -1; /* Reste bien au fond */
   pointer-events: none; /* Laisse cliquer à travers */
 }
+
+
+/* ============================================================
+   RESPONSIVE — tablette et téléphone
+   (tout ce qui est au-dessus reste valable sur ordinateur)
+   ============================================================ */
+
+/* Le menu est fixe : on décale les ancres pour que le titre
+   d'une section ne se cache pas derrière lui */
+@media (max-width: 900px) {
+    html { scroll-padding-top: 64px; }
+
+    /* --- MENU : une seule ligne qu'on fait glisser du doigt --- */
+    header { padding: 10px 0; }
+
+    .nav-menu {
+        flex-wrap: nowrap;
+        justify-content: flex-start;
+        gap: 8px;
+        max-width: 100%;
+        padding: 2px 12px;
+        box-sizing: border-box;
+        overflow-x: auto;
+        -webkit-overflow-scrolling: touch;
+        scrollbar-width: none;            /* Firefox */
+    }
+    .nav-menu::-webkit-scrollbar { display: none; }  /* Chrome / Safari */
+
+    .nav-menu a { flex-shrink: 0; }
+
+    .nav-menu button {
+        white-space: nowrap;
+        padding: 7px 12px;
+        font-size: 13px;
+    }
+
+    /* --- Ajustements tablette --- */
+    .profil-layout { gap: 2rem; }
+    .profil-img-wrap { width: 240px; height: 240px; }
+    .comp-layout { gap: 1.5rem; }
+    .contact-layout { gap: 2rem; }
+}
+
+
+/* ------------------------------------------------------------
+   TÉLÉPHONE ET PETITE TABLETTE
+   ------------------------------------------------------------ */
+@media (max-width: 768px) {
+
+    /* On libère de la place sur les côtés */
+    body { padding: 0; }
+
+    .nom_présentation, .Profil, .bts_sio, .compétences,
+    .stage, .projet, .certifications, .veille, .contact {
+        padding: 32px 16px 48px;
+        min-height: 100vh;
+        min-height: 100svh;     /* hauteur réellement visible sur mobile */
+    }
+    .nom_présentation { padding-top: 80px; }
+
+    /* --- Textes --- */
+    h1 { font-size: 2rem; margin-bottom: 16px; }
+    h2 { font-size: 1.4rem; }
+    p  { font-size: 1rem; }
+
+    /* --- Accueil --- */
+    .hero-subtitle {
+        font-size: 11px;
+        letter-spacing: 2px;
+        line-height: 1.6;
+    }
+    .hero-name {
+        font-size: clamp(1.3rem, 7vw, 2rem);
+        letter-spacing: 1px;
+    }
+
+    /* --- Profil : photo au-dessus du texte --- */
+    .profil-layout {
+        flex-direction: column;
+        gap: 1.5rem;
+        width: 100%;
+    }
+    .profil-img-wrap { width: 200px; height: 200px; }
+
+    /* --- Compétences : tout en une seule colonne --- */
+    .comp-layout,
+    .comp-layout.detail-open {
+        display: flex;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 1.5rem;
+        transition: none;
+    }
+    .cv-thumb-wrap { max-width: 300px; }
+    .filter-btn { padding: 8px 14px; }
+    .badge { padding: 8px 14px; }
+
+    /* Le panneau de détail : caché au repos, et quand on touche un badge
+       il se colle en bas de l'écran pour qu'on le voie tout de suite
+       (sinon il apparaîtrait tout en bas de la liste, hors de vue) */
+    .skill-detail { display: none; }
+
+    .comp-layout.detail-open .skill-detail {
+        display: flex;
+        position: sticky;
+        bottom: 12px;
+        z-index: 20;
+        box-sizing: border-box;
+        max-height: 55vh;
+        overflow-y: auto;
+        background: #f1ece2;              /* opaque, car il passe devant le reste */
+        box-shadow: 0 8px 30px rgba(27, 67, 50, 0.25);
+    }
+    .skill-detail-close { font-size: 20px; padding: 4px 8px; }
+
+    /* --- Stage --- */
+    .stage-card { padding: 1.25rem; gap: 1.25rem; }
+    .stage-header { flex-direction: column; gap: 0.75rem; }
+    .stage-header-meta { align-items: flex-start; }
+    .stage-poste { font-size: 1.2rem; }
+    .stage-rapport-btn { align-self: stretch; text-align: center; }
+
+    /* --- Projets (accueil) : les 3 catégories l'une sous l'autre --- */
+    .projet-cats {
+        flex-direction: column;
+        align-items: center;
+        gap: 1rem;
+        width: 100%;
+    }
+    .projet-cat-btn {
+        width: 100%;
+        max-width: 320px;
+        min-width: 0;
+        box-sizing: border-box;
+        padding: 1.25rem 1.5rem;
+    }
+
+    /* --- Certifications --- */
+    .carrousel-wrapper { gap: 6px; }
+    .carrousel-arrow { width: 30px; height: 30px; font-size: 14px; }
+    .carrousel-track { gap: 14px; }
+    .cert-card { width: 160px; padding: 20px 12px; }
+
+    /* Le panneau passe en une colonne : certificat au-dessus, texte dessous.
+       Le haut est plus large pour que la croix ne recouvre pas l'image */
+    .cert-detail {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 1.25rem;
+        padding: 3rem 1.25rem 1.25rem;
+    }
+    .cert-detail-close { top: 10px; right: 12px; font-size: 22px; padding: 4px 8px; }
+    .cert-detail-link { align-self: stretch; text-align: center; }
+
+    /* --- Contact : coordonnées puis formulaire --- */
+    .contact-layout { grid-template-columns: minmax(0, 1fr); gap: 2rem; }
+    .contact-item { align-items: flex-start; }
+    .contact-item span:not(.contact-icon) { overflow-wrap: anywhere; }
+    .contact-reseaux { flex-wrap: wrap; }
+
+    /* 16px minimum dans les champs, sinon l'iPhone zoome tout seul au clic */
+    .form-group input,
+    .form-group textarea { font-size: 16px; }
+    .form-submit { align-self: stretch; padding: 12px 24px; }
+}
+
+
+/* ------------------------------------------------------------
+   PETITS TÉLÉPHONES
+   ------------------------------------------------------------ */
+@media (max-width: 480px) {
+    h1 { font-size: 1.7rem; }
+    .profil-img-wrap { width: 170px; height: 170px; }
+    .nav-menu button { padding: 6px 10px; font-size: 12px; }
+    .cert-card { width: 150px; }
+}
+
+
+/* ------------------------------------------------------------
+   ÉCRANS TACTILES (pas de survol possible)
+   Sur iPhone, un effet "au survol" qui change l'affichage oblige
+   parfois à toucher deux fois : on les neutralise ici.
+   ------------------------------------------------------------ */
+@media (hover: none) {
+    .cv-overlay { display: none; }
+
+    .nav-menu button:hover {
+        background: transparent;
+        color: #4f6d7a;
+        border-color: rgba(79, 109, 122, 0.4);
+        border-radius: 8px;
+        padding-left: 12px;
+        gap: 0;
+    }
+    .nav-menu button:hover::before { opacity: 0; font-size: 0; }
+}

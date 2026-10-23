@@ -322,3 +322,45 @@
     margin-top: 0.5rem;
 }
 .projet-aside-link:hover { background: #d8f3dc; }
+
+
+
+/* ============================================================
+   RESPONSIVE — pages projets
+   ============================================================ */
+
+/* Tablette : 2 vignettes par ligne */
+@media (max-width: 900px) {
+    .projets-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
+/* Page détail : le texte et la colonne latérale passent l'un sous l'autre */
+@media (max-width: 800px) {
+    .projet-detail-content {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 2rem;
+    }
+    .projet-detail-aside { position: static; }   /* plus de colonne collante */
+    .projet-detail-list li { overflow-wrap: anywhere; }
+}
+
+/* Téléphone : 1 vignette par ligne */
+@media (max-width: 600px) {
+    .page-projets { padding-top: 8px; }
+
+    .projets-main,
+    .projet-detail-main { padding: 1rem 16px 3rem; }
+
+    .projets-grid {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 1rem;
+    }
+
+    .projets-header h1 { font-size: 1.8rem; }
+    .projet-detail-header h1 { font-size: 1.5rem; }
+
+    .projets-filters { gap: 8px; }
+    .projets-filter-btn { padding: 8px 14px; }
+
+    .projet-detail-img-wrap { margin-bottom: 1.5rem; }
+}
