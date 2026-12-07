@@ -581,3 +581,56 @@ body.veille-modale-ouverte { overflow: hidden; }
 @media (max-width: 420px) {
     .veille-outils-grid { grid-template-columns: minmax(0, 1fr); }
 }
+
+
+/* --- SOLUTIONS / PROJET PRO / MÉTHODE (ajout) --- */
+.veille-solutions-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1rem;
+    margin-top: 1rem;
+}
+
+.veille-solution-card {
+    background: rgba(27, 67, 50, 0.04);
+    border: 1px solid rgba(27, 67, 50, 0.12);
+    border-radius: 14px;
+    padding: 1.2rem 1.4rem;
+    text-align: left;
+    transition: 0.2s;
+}
+.veille-solution-card:hover {
+    background: #d8f3dc;
+    border-color: #40916c;
+}
+
+.veille-solution-card h3 {
+    font-size: 15px;
+    color: #1b4332;
+    font-weight: 600;
+    margin: 0 0 0.6rem;
+}
+
+.veille-solution-card ul,
+.veille-methode-liste {
+    margin: 0;
+    padding-left: 1.2rem;
+    font-size: 13px;
+    color: #3d4744;
+    line-height: 1.65;
+}
+
+.veille-solution-card li,
+.veille-methode-liste li { margin-bottom: 0.45rem; }
+
+.veille-solution-card em {
+    color: #40916c;
+    font-size: 12px;
+}
+
+.veille-methode { margin-top: 1rem; }
+.veille-methode-liste { font-size: 14px; }
+
+@media (max-width: 800px) {
+    .veille-solutions-grid { grid-template-columns: 1fr; }
+}
