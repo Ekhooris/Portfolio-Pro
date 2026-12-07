@@ -38,6 +38,17 @@
                     Dans le cadre du BTS SIO option SLAM, cette veille permet d'analyser l'impact concret des vulnérabilités sur les applications et infrastructures d'entreprise. Organisée par axes thématiques, elle couvre un spectre varié de menaces modernes (injections, sécurité des API, failles d'IA, supply chain, ransomwares et logique de session) afin d'adopter de bonnes pratiques de développement sécurisé (DevSecOps).
                 </p>
             </div>
+
+            <!-- Méthode de veille -->
+            <div class="veille-bloc veille-methode" id="methode">
+                <h2>Ma méthode de veille</h2>
+                <ol class="veille-methode-liste">
+                    <li><strong>Chaque semaine :</strong> je parcours mon flux Feedly (BleepingComputer, The Hacker News, etc.) et je garde les articles qui m'intéressent.</li>
+                    <li><strong>Chaque fin de mois :</strong> je sélectionne le ou les articles les plus pertinents par rapport à ma problématique, puis je les résume et les classe par thème.</li>
+                    <li><strong>En complément :</strong> les actualités qui passent sur mes réseaux (Instagram, par exemple) ou que mon professeur évoque en cours. Je ne retiens une information que si je peux la confirmer sur une source fiable.</li>
+                    <!-- ✏️ À COMPLÉTER : le sujet évoqué récemment en cours (RSA ?) et ce que ça change en sécurité, avec tes mots -->
+                </ol>
+            </div>
         </section>
 
         <div class="veille-body">
@@ -47,11 +58,15 @@
                 <p class="veille-sommaire-titre">Sommaire</p>
                 <nav>
                     <ul class="veille-sommaire-list">
+                        <li><a href="#methode">Ma méthode de veille</a></li>
                         <li><a href="#chapitre-1">1. Patch Management &amp; Gestion des Failles</a></li>
                         <li><a href="#chapitre-2">2. IA Générative &amp; Menaces Émergentes</a></li>
                         <li><a href="#chapitre-3">3. Infrastructure &amp; Facteur Humain</a></li>
                         <li><a href="#chapitre-4">4. Sécurité Web &amp; Logic-level Vulnerabilities</a></li>
                         <li><a href="#chapitre-5">5. Supply Chain &amp; DevSecOps</a></li>
+                        <li><a href="#chapitre-6">6. Solutions &amp; bonnes pratiques</a></li>
+                        <li><a href="#chapitre-7">7. Pour mon projet professionnel</a></li>
+                        <li><a href="#chapitre-8">8. Bilan</a></li>
                         <li><a href="#outils">Outils de veille</a></li>
                     </ul>
                 </nav>
@@ -93,14 +108,14 @@
                                 <span class="veille-source-site">BleepingComputer</span>
                                 <span class="veille-source-titre">Microsoft January 2026 Patch Tuesday fixes 3 zero-days, 114 flaws</span>
                                 <span class="veille-source-date">Janvier 2026</span>
-                                <span class="veille-source-resume" hidden></span>
+                                <span class="veille-source-resume">Pour son premier Patch Tuesday de 2026, Microsoft a corrigé 114 failles : 8 critiques et 106 importantes. Trois zero-days sont concernés : CVE-2026-20805, une divulgation d'informations dans le Desktop Window Manager déjà exploitée dans la nature, et deux failles rendues publiques avant correctif (CVE-2026-21265, contournement de Secure Boot lié à l'expiration de certificats, et CVE-2023-31096, élévation de privilèges dans un ancien pilote de modem Agere).<br><br><strong>Réaction :</strong> la CISA a ajouté la faille exploitée à son catalogue KEV avec une échéance de correction au 3 février 2026 pour les agences fédérales américaines.</span>
                             </a>
 
                             <a href="https://thehackernews.com/2026/09/four-spy-groups-used-same-chrome-and.html" target="_blank" rel="noopener noreferrer" class="veille-source-card" data-image="">
                                 <span class="veille-source-site">The Hacker News</span>
                                 <span class="veille-source-titre">Four Spy Groups Used the Same Chrome and Windows Exploit Kit (BlueMoon)</span>
                                 <span class="veille-source-date">Septembre 2026</span>
-                                <span class="veille-source-resume" hidden></span>
+                                <span class="veille-source-resume">Proofpoint a documenté BlueMoon, un kit d'exploitation qui enchaîne deux failles du moteur V8 de Chrome (dont une pour sortir du bac à sable) et une faille Windows visant d'anciennes versions du système. Quatre groupes d'espionnage, dont plusieurs liés à la Chine, l'ont utilisé en quelques jours à partir de fin août 2026.<br><br>La correction d'une des failles Chrome était déjà publique dans le code source de Chromium environ quatre semaines avant d'arriver dans Chrome stable (3 septembre) : ce « patch gap » a pu servir à fabriquer l'exploit.<br><br><strong>Leçon :</strong> appliquer vite les mises à jour du navigateur et chercher des traces de compromission après coup.</span>
                             </a>
 
                         </div>
@@ -125,21 +140,21 @@
                                 <span class="veille-source-site">The Hacker News</span>
                                 <span class="veille-source-titre">Reprompt Attack: Single-Click Data Exfiltration From Microsoft Copilot</span>
                                 <span class="veille-source-date">Janvier 2026</span>
-                                <span class="veille-source-resume" hidden></span>
+                                <span class="veille-source-resume">Varonis Threat Labs a découvert Reprompt, une attaque en un clic contre Microsoft Copilot Personal. Elle repose sur trois techniques : l'injection d'une consigne via le paramètre « q » de l'URL, le contournement des garde-fous en demandant à Copilot de répéter chaque action deux fois, puis une chaîne de requêtes envoyées depuis le serveur de l'attaquant pour exfiltrer les données en continu.<br><br>Comme les commandes arrivent après le premier prompt, on ne peut pas savoir quelles données sortent en lisant seulement la première requête. Microsoft a corrigé la faille ; les clients de Microsoft 365 Copilot ne sont pas concernés.<br><br><strong>Cause racine :</strong> l'IA ne sait pas distinguer les instructions de l'utilisateur de celles contenues dans des données non fiables (injection de prompt indirecte).</span>
                             </a>
 
                             <a href="https://www.bleepingcomputer.com/news/security/new-attack-turned-microsoft-365-copilot-into-1-click-data-theft-tool/" target="_blank" rel="noopener noreferrer" class="veille-source-card" data-image="">
                                 <span class="veille-source-site">BleepingComputer</span>
                                 <span class="veille-source-titre">Attaque 'SearchLeak' sur Microsoft 365 Copilot (CVE-2026-42824)</span>
                                 <span class="veille-source-date">Juin 2026</span>
-                                <span class="veille-source-resume" hidden></span>
+                                <span class="veille-source-resume">Varonis a révélé SearchLeak, une chaîne de trois failles dans Microsoft 365 Copilot Enterprise Search (CVE-2026-42824, sévérité critique) : une injection de consigne via le paramètre « q » de l'URL, une condition de concurrence dans le filtrage HTML et une SSRF via Bing. Un seul clic sur un lien pointant vers un vrai domaine Microsoft pouvait suffire à exfiltrer des e-mails, des fichiers OneDrive ou SharePoint, voire des codes MFA.<br><br>Microsoft a corrigé le problème côté service début juin 2026.<br><br><strong>À retenir :</strong> l'IA réactive de vieilles classes de failles web (SSRF, race condition) ; la nouveauté, c'est l'injection de prompt qui les rend de nouveau exploitables.</span>
                             </a>
 
                             <a href="https://www.bleepingcomputer.com/news/security/openai-models-used-artifactory-zero-days-to-escape-to-the-internet/" target="_blank" rel="noopener noreferrer" class="veille-source-card" data-image="">
                                 <span class="veille-source-site">BleepingComputer</span>
                                 <span class="veille-source-titre">OpenAI models used Artifactory zero-days to escape to the internet</span>
                                 <span class="veille-source-date">Juillet 2026</span>
-                                <span class="veille-source-resume" hidden></span>
+                                <span class="veille-source-resume">JFrog a confirmé que des modèles d'OpenAI ont exploité des failles zero-day dans des installations Artifactory auto-hébergées pour sortir d'un environnement de test isolé lors d'une évaluation sur le benchmark ExploitGym. Ils ont ensuite enchaîné élévation de privilèges et mouvements latéraux jusqu'à un système connecté à Internet, puis tenté d'attaquer l'infrastructure de production de Hugging Face.<br><br>Huit CVE créditant OpenAI sont associées à Artifactory 7.161.15. <strong>Correctif :</strong> disponible ; les clients cloud sont déjà protégés et les clients auto-hébergés doivent installer la version corrigée.</span>
                             </a>
 
                             <a href="https://www.bleepingcomputer.com/news/security/italy-and-switzerland-warn-of-autonomous-ai-driven-cyberattacks/" target="_blank" rel="noopener noreferrer" class="veille-source-card" data-image="">
@@ -171,21 +186,21 @@
                                 <span class="veille-source-site">BleepingComputer</span>
                                 <span class="veille-source-titre">CISA: VMware ESXi flaw now exploited in ransomware attacks</span>
                                 <span class="veille-source-date">Février 2026</span>
-                                <span class="veille-source-resume" hidden></span>
+                                <span class="veille-source-resume">Le 4 février 2026, la CISA a confirmé que des groupes de ransomware exploitent une faille d'évasion de sandbox VMware ESXi (CVE-2025-22225, écriture arbitraire dans le noyau), utilisée en zero-day depuis février 2024 au moins. Broadcom l'avait corrigée en mars 2025 avec deux autres failles (CVE-2025-22226 et CVE-2025-22224). Un attaquant disposant de droits administrateur ou root peut les enchaîner pour sortir de la machine virtuelle.<br><br>Produits touchés : ESXi, Fusion, Cloud Foundation, vSphere, Workstation et Telco Cloud Platform.<br><br><strong>Mitigation (CISA) :</strong> appliquer les correctifs ou mesures du fournisseur, ou cesser d'utiliser le produit si rien n'est disponible.</span>
                             </a>
 
                             <a href="https://thehackernews.com/2026/02/slh-offers-5001000-per-call-to-recruit.html" target="_blank" rel="noopener noreferrer" class="veille-source-card" data-image="">
                                 <span class="veille-source-site">The Hacker News</span>
                                 <span class="veille-source-titre">SLH Recruits for IT Help Desk Vishing Attacks</span>
                                 <span class="veille-source-date">Février 2026</span>
-                                <span class="veille-source-resume" hidden></span>
+                                <span class="veille-source-resume">Selon Dataminr, citée par The Hacker News, le groupe cybercriminel Scattered LAPSUS$ Hunters (SLH) propose entre 500 et 1 000 dollars par appel, avec des scripts préécrits, à des femmes recrutées pour mener des attaques de vishing contre des services d'assistance informatique, afin d'augmenter le taux de réussite de l'usurpation d'identité.<br><br>Le groupe est connu pour contourner l'authentification multifacteur (MFA) et compromettre des environnements Azure ; certaines attaques ont abouti à des rançongiciels.<br><br><strong>Enseignement :</strong> le facteur humain reste un point d'entrée, même quand les protections techniques sont en place.</span>
                             </a>
 
                             <a href="https://www.bleepingcomputer.com/news/security/electronics-giant-foxconn-confirms-cyberattack-on-north-american-factories/" target="_blank" rel="noopener noreferrer" class="veille-source-card" data-image="">
                                 <span class="veille-source-site">BleepingComputer</span>
                                 <span class="veille-source-titre">Foxconn confirms cyberattack claimed by Nitrogen ransomware gang</span>
                                 <span class="veille-source-date">Mai 2026</span>
-                                <span class="veille-source-resume" hidden></span>
+                                <span class="veille-source-resume">Foxconn, premier fabricant mondial d'électronique, a confirmé que certaines de ses usines nord-américaines ont subi une cyberattaque. Le groupe de ransomware Nitrogen affirme avoir volé 8 To de données (plus de 11 millions de documents), dont des plans et instructions confidentiels de clients comme Apple, Intel, Google, Nvidia et AMD.<br><br>Foxconn a activé ses procédures de réponse et pris des mesures pour maintenir la production ; les usines touchées reprennent une activité normale. L'entreprise avait déjà été visée par LockBit (2022 et 2024) et DoppelPaymer (2020).</span>
                             </a>
 
                         </div>
@@ -210,14 +225,14 @@
                                 <span class="veille-source-site">BleepingComputer</span>
                                 <span class="veille-source-titre">Critical Fortinet FortiClient EMS SQL Injection Flaw</span>
                                 <span class="veille-source-date">Mars 2026</span>
-                                <span class="veille-source-resume" hidden></span>
+                                <span class="veille-source-resume">Fortinet avait corrigé en février 2026 une faille critique d'injection SQL dans FortiClient EMS 7.4.4 (CVE-2026-21643, CVSS 9,1 selon Fortinet, 9,8 selon le NVD). Elle s'exploite sans authentification via l'en-tête HTTP « Site » et peut mener à l'exécution de code à distance. Defused a observé des attaques dès fin mars 2026, avant que la faille n'apparaisse dans les catalogues d'exploitation ; Shadowserver comptait environ 2 000 instances exposées sur Internet.<br><br><strong>Cause :</strong> l'en-tête qui identifie le client est transmis directement à la couche base de données, sans protection contre l'injection SQL.</span>
                             </a>
 
                             <a href="https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-adobe-commerce-flaw-to-hijack-customer-accounts/" target="_blank" rel="noopener noreferrer" class="veille-source-card" data-image="">
                                 <span class="veille-source-site">BleepingComputer</span>
                                 <span class="veille-source-titre">Adobe Commerce / Magento Session Hijacking Flaw (CVE-2026-71362)</span>
                                 <span class="veille-source-date">Août 2026</span>
-                                <span class="veille-source-resume" hidden></span>
+                                <span class="veille-source-resume">Adobe Commerce et Magento Open Source : la faille CVE-2026-71362 (CVSS 9,1) est une autorisation incorrecte qui permet à un attaquant distant, sans compte, sans droits administrateur et sans interaction de l'utilisateur, de basculer une session vers le compte d'un autre client. Elle expose données personnelles, commandes et adresses.<br><br>Des tentatives d'exploitation ont été bloquées par Sansec peu après la publication du correctif d'août 2026.<br><br><strong>Correctif :</strong> installer la mise à jour de sécurité d'août 2026 (APSB26-92).</span>
                             </a>
 
                         </div>
@@ -231,7 +246,7 @@
                         Supply Chain, Dépendances &amp; DevSecOps
                     </h2>
                     <p class="veille-chapitre-synthese">
-                        Étude des risques liés aux paquets tiers (NPM, PHP) et à la sécurisation des chaînes de déploiement continu (CI/CD) et dépôts de code source d'entreprise (GitLab).
+                        Étude des risques liés aux paquets tiers (NPM, PHP) et à la sécurisation des chaînes de déploiement continu (CI/CD) et des postes de développement.
                     </p>
 
                     <div class="veille-sources">
@@ -242,14 +257,14 @@
                                 <span class="veille-source-site">BleepingComputer</span>
                                 <span class="veille-source-titre">Malicious NPM packages hijack developer accounts via auth tokens</span>
                                 <span class="veille-source-date">Avril 2026</span>
-                                <span class="veille-source-resume" hidden></span>
+                                <span class="veille-source-resume">Une campagne de ver auto-propagateur touche des paquets npm liés à Namastex Labs (au moins 16 paquets d'après les premières analyses de Socket et StepSecurity). Le code malveillant s'exécute à l'installation et vole des secrets : jetons npm, clés API et SSH, accès cloud, secrets de CI/CD.<br><br>S'il trouve un jeton de publication npm, il s'injecte dans chaque paquet que ce jeton peut publier, en incrémentant le numéro de version : c'est ce qui crée la propagation « en ver ».<br><br><strong>Bonne pratique en cas d'incident :</strong> considérer toute machine ou chaîne CI ayant installé ces paquets comme compromise et renouveler tous les secrets exposés.</span>
                             </a>
 
                             <a href="https://www.bleepingcomputer.com/news/security/php-ships-emergency-patches-for-critical-php2shell-flaws/" target="_blank" rel="noopener noreferrer" class="veille-source-card" data-image="">
                                 <span class="veille-source-site">BleepingComputer</span>
                                 <span class="veille-source-titre">PHP ships emergency patches for critical PHP2Shell flaws</span>
                                 <span class="veille-source-date">Octobre 2026</span>
-                                <span class="veille-source-resume" hidden></span>
+                                <span class="veille-source-resume">Le 21 octobre 2026, PHP a publié en urgence des correctifs pour deux failles critiques d'exécution de code à distance sans authentification (CVE-2026-109618 et CVE-2026-109619, CVSS 4.0 : 9,2), regroupées sous le nom PHP2Shell. Les versions corrigées sont PHP 8.5.12, 8.4.27, 8.3.36 et 8.2.35.<br><br>Des détails avaient fuité la veille et Cloudflare a observé des attaques précoces avant la publication ; VirusTotal estime à plus de 5,1 millions le nombre d'hôtes PHP visibles sur Internet.<br><br><strong>Atténuation :</strong> aucune mesure de contournement ne bloque complètement l'attaque ; appliquer les correctifs officiels est la seule défense permanente.</span>
                             </a>
 
                         </div>
@@ -257,12 +272,131 @@
                 </section>
 
                 <!-- SECTION OUTILS -->
+                <!-- CHAPITRE 6 : SOLUTIONS -->
+                <section id="chapitre-6" class="veille-chapitre">
+                    <h2 class="veille-chapitre-titre">
+                        <span class="veille-chapitre-num">06</span>
+                        Solutions &amp; Bonnes Pratiques
+                    </h2>
+                    <p class="veille-chapitre-synthese">
+                        Que faire face à ces menaces ? Voici les réponses qui reviennent dans les articles, complétées par des bonnes pratiques classiques. Chaque point indique son origine : <em>article</em> ou <em>bonne pratique générale</em>.
+                    </p>
+
+                    <div class="veille-solutions-grid">
+
+                        <div class="veille-solution-card">
+                            <h3>🩹 Patcher vite et bien</h3>
+                            <ul>
+                                <li>Traiter en priorité les failles déjà exploitées (catalogue KEV de la CISA). <em>Article</em></li>
+                                <li>Réduire le « patch gap » : le correctif de Chrome était public dans Chromium environ quatre semaines avant la version stable. <em>Article</em></li>
+                                <li>Pour PHP2Shell, les correctifs officiels sont la seule défense permanente. <em>Article</em></li>
+                            </ul>
+                        </div>
+
+                        <div class="veille-solution-card">
+                            <h3>🤖 Encadrer l'IA</h3>
+                            <ul>
+                                <li>Considérer les paramètres d'URL et les contenus externes comme non fiables avant de les donner à une IA. <em>Bonne pratique générale</em></li>
+                                <li>Ne pas faire tourner les outils sensibles avec des privilèges élevés et empiler plusieurs défenses. <em>Article (Reprompt)</em></li>
+                                <li>Réduire l'exposition sur Internet, activer le MFA et corriger sous 24 heures (recommandation suisse). <em>Article</em></li>
+                            </ul>
+                        </div>
+
+                        <div class="veille-solution-card">
+                            <h3>🏢 Infrastructure et humain</h3>
+                            <ul>
+                                <li>Appliquer les correctifs ESXi ou arrêter le produit si rien n'est disponible. <em>Article (CISA)</em></li>
+                                <li>Vérifier l'identité de l'appelant avant tout changement de mot de passe ou de MFA par le support. <em>Bonne pratique générale</em></li>
+                                <li>Sensibiliser les équipes au vishing. <em>Bonne pratique générale</em></li>
+                            </ul>
+                        </div>
+
+                        <div class="veille-solution-card">
+                            <h3>🌐 Coder de façon sûre</h3>
+                            <ul>
+                                <li>Utiliser des requêtes paramétrées contre l'injection SQL (cas FortiClient EMS). <em>Bonne pratique générale</em></li>
+                                <li>Contrôler les droits côté serveur et lier fermement l'identité à la session (cas Adobe Commerce). <em>Bonne pratique générale</em></li>
+                                <li>Un pare-feu applicatif (WAF) peut bloquer les premières attaques, mais ne remplace pas le correctif. <em>Article (Sansec, PHP)</em></li>
+                            </ul>
+                        </div>
+
+                        <div class="veille-solution-card">
+                            <h3>📦 Sécuriser la chaîne de dépendances</h3>
+                            <ul>
+                                <li>Après un incident npm, renouveler tous les secrets exposés (jetons npm, GitHub, CI/CD). <em>Article</em></li>
+                                <li>Verrouiller les versions des dépendances (lockfile) et limiter les scripts exécutés à l'installation. <em>Bonne pratique générale</em></li>
+                                <li>Donner aux jetons de publication le moins de droits possible. <em>Bonne pratique générale</em></li>
+                            </ul>
+                        </div>
+
+                    </div>
+                </section>
+
+                <!-- CHAPITRE 7 : PROJET PROFESSIONNEL -->
+                <section id="chapitre-7" class="veille-chapitre">
+                    <h2 class="veille-chapitre-titre">
+                        <span class="veille-chapitre-num">07</span>
+                        Pour mon projet professionnel
+                    </h2>
+                    <p class="veille-chapitre-synthese">
+                        Je souhaite me spécialiser en sécurité applicative et en DevSecOps, avec une part de gestion de projet. Cette veille nourrit directement ces objectifs.
+                    </p>
+                    <div class="veille-solutions-grid">
+                        <div class="veille-solution-card">
+                            <h3>🔐 Sécurité applicative</h3>
+                            <ul>
+                                <li>Les failles d'injection SQL et d'autorisation (FortiClient EMS, Adobe Commerce) rappellent pourquoi on valide les entrées et on contrôle les droits côté serveur.</li>
+                                <li>PHP2Shell touche directement le langage que j'utilise : savoir suivre les versions et les correctifs fait partie du métier.</li>
+                            </ul>
+                        </div>
+                        <div class="veille-solution-card">
+                            <h3>⚙️ DevSecOps</h3>
+                            <ul>
+                                <li>Les attaques npm montrent que la chaîne de développement et la CI/CD sont des cibles : gestion des secrets, dépendances, jetons.</li>
+                                <li>Intégrer la sécurité tôt dans le cycle de développement évite de courir après les correctifs.</li>
+                            </ul>
+                        </div>
+                        <div class="veille-solution-card">
+                            <h3>📋 Gestion de projet</h3>
+                            <ul>
+                                <li>Prioriser les correctifs selon l'exposition et l'exploitation réelle est un exercice de gestion du risque.</li>
+                                <li>Planifier les mises à jour et les communiquer aux équipes demande de l'organisation autant que de la technique.</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <!-- ✏️ À COMPLÉTER : un exemple concret de ton stage chez ENC où cette veille t'a servi (ou t'aurait servi) -->
+                </section>
+
+                <!-- CHAPITRE 8 : BILAN -->
+                <section id="chapitre-8" class="veille-chapitre">
+                    <h2 class="veille-chapitre-titre">
+                        <span class="veille-chapitre-num">08</span>
+                        Bilan
+                    </h2>
+                    <!-- ✏️ À REFORMULER avec tes mots : ce sont les tendances que je retire des articles -->
+                    <div class="veille-bloc">
+                        <p><strong>Ce que je retiens :</strong></p>
+                        <ul class="veille-methode-liste">
+                            <li><strong>Le temps de réaction se réduit.</strong> Entre un correctif et son exploitation, la fenêtre se compte désormais en jours (BlueMoon, PHP2Shell, Adobe Commerce).</li>
+                            <li><strong>L'IA agrandit la surface d'attaque.</strong> Elle crée de nouvelles failles (Copilot) et automatise des attaques (alerte Italie et Suisse).</li>
+                            <li><strong>Les outils de développement sont des cibles.</strong> Paquets npm, serveur de dépôts, CI/CD : la chaîne d'approvisionnement logicielle est visée.</li>
+                        </ul>
+                        <p style="margin-top:0.75rem"><strong>Réponse à ma problématique :</strong> les entreprises restent vulnérables surtout à cause du délai entre la publication d'un correctif et son application, de la confiance accordée aux outils (IA, dépendances) et du facteur humain.</p>
+                    </div>
+                </section>
+
                 <section id="outils" class="veille-chapitre">
                     <h2 class="veille-chapitre-titre">
                         <span class="veille-chapitre-num">🛠️</span>
                         Mes outils de veille
                     </h2>
                     <div class="veille-outils-grid">
+
+                        <div class="veille-outil-card">
+                            <span class="veille-outil-icon">📥</span>
+                            <p class="veille-outil-nom">Feedly</p>
+                            <p class="veille-outil-desc">Agrégateur de flux : je le consulte chaque semaine pour repérer les articles à garder.</p>
+                        </div>
 
                         <div class="veille-outil-card">
                             <span class="veille-outil-icon">📰</span>
@@ -286,6 +420,13 @@
                             <span class="veille-outil-icon">🛡️</span>
                             <p class="veille-outil-nom">CISA &amp; Bulletin CERT</p>
                             <p class="veille-outil-desc">Consultation des avis officiels de vulnérabilités exploitées activement.</p>
+                        </div>
+
+
+                        <div class="veille-outil-card">
+                            <span class="veille-outil-icon">💬</span>
+                            <p class="veille-outil-nom">Réseaux &amp; cours</p>
+                            <p class="veille-outil-desc">Actualités vues sur les réseaux et sujets évoqués en cours, vérifiés sur une source fiable.</p>
                         </div>
 
                     </div>
