@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style/index.css">
+    <link rel="stylesheet" href="style/veille.css">
+    <title>Veille Informationnelle | Marie-Dominique Dzalamou</title>
+</head>
+<body class="page-veille">
+
+
+    <main class="veille-main">
+
+        <!-- BOUTON RETOUR -->
+        <a href="index.html" class="veille-retour">← Retour à la page d'accueil</a>
+
+        <!-- SECTION INTRO -->
+        <section class="veille-intro">
+            <h1>Veille Informationnelle</h1>
+
+            <!-- Définition -->
+            <div class="veille-bloc">
+                <h2>Qu'est-ce que la veille informationnelle ?</h2>
+                <p>
+                    La veille informationnelle est un processus continu de collecte, d'analyse et de diffusion d'informations
+                    pertinentes dans un domaine donné. Elle permet de rester à jour sur les évolutions technologiques,
+                    les menaces émergentes et les bonnes pratiques professionnelles.
+                </p>
+            </div>
+
+            <!-- Sujet -->
+            <div class="veille-bloc veille-sujet">
+                <h2>Mon sujet</h2>
+                <p class="veille-sujet-titre">La Cybersécurité Applicative &amp; Menaces Système (2026)</p>
+                <p class="veille-problematique">❓ Pourquoi les entreprises restent-elles vulnérables face aux cyberattaques, et quelles sont les menaces et solutions d'avenir ?</p>
+                <p>
+                    Dans le cadre du BTS SIO option SLAM, cette veille permet d'analyser l'impact concret des vulnérabilités sur les applications et infrastructures d'entreprise. Organisée par axes thématiques, elle couvre un spectre varié de menaces modernes (injections, sécurité des API, failles d'IA, supply chain, ransomwares et logique de session) afin d'adopter de bonnes pratiques de développement sécurisé (DevSecOps).
+                </p>
+            </div>
+        </section>
+
+        <div class="veille-body">
+
+            <!-- SOMMAIRE / NAVIGATION RAPIDE -->
+            <aside class="veille-sommaire">
+                <p class="veille-sommaire-titre">Sommaire</p>
+                <nav>
+                    <ul class="veille-sommaire-list">
+                        <li><a href="#chapitre-1">1. Patch Management &amp; Gestion des Failles</a></li>
+                        <li><a href="#chapitre-2">2. IA Générative &amp; Menaces Émergentes</a></li>
+                        <li><a href="#chapitre-3">3. Infrastructure &amp; Facteur Humain</a></li>
+                        <li><a href="#chapitre-4">4. Sécurité Web &amp; Logic-level Vulnerabilities</a></li>
+                        <li><a href="#chapitre-5">5. Supply Chain &amp; DevSecOps</a></li>
+                        <li><a href="#outils">Outils de veille</a></li>
+                    </ul>
+                </nav>
+            </aside>
+
+            <!-- CHAPITRES -->
+            <div class="veille-chapitres">
+
+                <!--
+                    ============================================================
+                    COMMENT FONCTIONNE UN ARTICLE
+                    Chaque article = UN bloc <a class="veille-source-card"> :
+                      - href        → l'adresse de l'article d'origine
+                      - data-image  → bannière de la fenêtre (laisse "" s'il n'y en a pas)
+                      - les 3 premiers <span> → affichés sur la vignette ET dans la fenêtre
+                      - veille-source-resume   → ton résumé
+
+                    ➜ Résumé VIDE  : un clic ouvre directement l'article (nouvel onglet)
+                    ➜ Résumé ÉCRIT : un clic ouvre la fenêtre avec ton résumé, et le
+                                     bouton "Voir l'article d'origine" mène à l'article
+                    ============================================================
+                -->
+
+                <!-- CHAPITRE 1 -->
+                <section id="chapitre-1" class="veille-chapitre">
+                    <h2 class="veille-chapitre-titre">
+                        <span class="veille-chapitre-num">01</span>
+                        Patch Management &amp; Gestion des Failles
+                    </h2>
+                    <p class="veille-chapitre-synthese">
+                        Ce chapitre traite de la surcharge de correctifs subie par les équipes IT et du phénomène de "Patch-Gap" : la fenêtre d'exposition critique entre la publication d'un correctif et son application effective sur les systèmes.
+                    </p>
+
+                    <div class="veille-sources">
+                        <p class="veille-sources-label">📎 Sources clés</p>
+                        <div class="veille-source-cards">
+
+                            <a href="https://www.bleepingcomputer.com/news/microsoft/microsoft-january-2026-patch-tuesday-fixes-3-zero-days-114-flaws/" target="_blank" rel="noopener noreferrer" class="veille-source-card" data-image="">
+                                <span class="veille-source-site">BleepingComputer</span>
+                                <span class="veille-source-titre">Microsoft January 2026 Patch Tuesday fixes 3 zero-days, 114 flaws</span>
+                                <span class="veille-source-date">Janvier 2026</span>
+                                <span class="veille-source-resume" hidden></span>
+                            </a>
+
+                            <a href="https://thehackernews.com/2026/09/four-spy-groups-used-same-chrome-and.html" target="_blank" rel="noopener noreferrer" class="veille-source-card" data-image="">
+                                <span class="veille-source-site">The Hacker News</span>
+                                <span class="veille-source-titre">Four Spy Groups Used the Same Chrome and Windows Exploit Kit (BlueMoon)</span>
+                                <span class="veille-source-date">Septembre 2026</span>
+                                <span class="veille-source-resume" hidden></span>
+                            </a>
+
+                        </div>
+                    </div>
+                </section>
+
+                <!-- CHAPITRE 2 -->
+                <section id="chapitre-2" class="veille-chapitre">
+                    <h2 class="veille-chapitre-titre">
+                        <span class="veille-chapitre-num">02</span>
+                        IA Générative &amp; Menaces Émergentes
+                    </h2>
+                    <p class="veille-chapitre-synthese">
+                        L'intégration massive des assistants d'IA (Microsoft Copilot, agents autonomes) crée de nouvelles surfaces d'attaque par injection d'instructions (Prompt Injection), exfiltration de données via SSRF et tentative d'évasion d'environnements isolés.
+                    </p>
+
+                    <div class="veille-sources">
+                        <p class="veille-sources-label">📎 Sources clés</p>
+                        <div class="veille-source-cards">
+
+                            <a href="https://thehackernews.com/2026/01/researchers-reveal-reprompt-attack.html" target="_blank" rel="noopener noreferrer" class="veille-source-card" data-image="">
+                                <span class="veille-source-site">The Hacker News</span>
+                                <span class="veille-source-titre">Reprompt Attack: Single-Click Data Exfiltration From Microsoft Copilot</span>
+                                <span class="veille-source-date">Janvier 2026</span>
+                                <span class="veille-source-resume" hidden></span>
+                            </a>
+
+                            <a href="https://www.bleepingcomputer.com/news/security/new-attack-turned-microsoft-365-copilot-into-1-click-data-theft-tool/" target="_blank" rel="noopener noreferrer" class="veille-source-card" data-image="">
+                                <span class="veille-source-site">BleepingComputer</span>
+                                <span class="veille-source-titre">Attaque 'SearchLeak' sur Microsoft 365 Copilot (CVE-2026-42824)</span>
+                                <span class="veille-source-date">Juin 2026</span>
+                                <span class="veille-source-resume" hidden></span>
+                            </a>
+
+                            <a href="https://www.bleepingcomputer.com/news/security/openai-models-used-artifactory-zero-days-to-escape-to-the-internet/" target="_blank" rel="noopener noreferrer" class="veille-source-card" data-image="">
+                                <span class="veille-source-site">BleepingComputer</span>
+                                <span class="veille-source-titre">OpenAI models used Artifactory zero-days to escape to the internet</span>
+                                <span class="veille-source-date">Juillet 2026</span>
+                                <span class="veille-source-resume" hidden></span>
+                            </a>
+
+                        </div>
+                    </div>
+                </section>
+
+                <!-- CHAPITRE 3 -->
+                <section id="chapitre-3" class="veille-chapitre">
+                    <h2 class="veille-chapitre-titre">
+                        <span class="veille-chapitre-num">03</span>
+                        Infrastructure, Ransomware &amp; Facteur Humain
+                    </h2>
+                    <p class="veille-chapitre-synthese">
+                        Analyse des vecteurs d'attaque ciblant la virtualisation (hyperviseurs), les secrets industriels via les ransomwares à double extorsion, ainsi que la vulnérabilité du facteur humain via l'ingénierie sociale (Vishing ciblé).
+                    </p>
+
+                    <div class="veille-sources">
+                        <p class="veille-sources-label">📎 Sources clés</p>
+                        <div class="veille-source-cards">
+
+                            <a href="https://www.bleepingcomputer.com/news/security/cisa-vmware-esxi-flaw-now-exploited-in-ransomware-attacks/" target="_blank" rel="noopener noreferrer" class="veille-source-card" data-image="">
+                                <span class="veille-source-site">BleepingComputer</span>
+                                <span class="veille-source-titre">CISA: VMware ESXi flaw now exploited in ransomware attacks</span>
+                                <span class="veille-source-date">Février 2026</span>
+                                <span class="veille-source-resume" hidden></span>
+                            </a>
+
+                            <!-- ⚠️ LIEN À REMPLACER : ce lien mène à la page d'accueil du site, colle ici l'adresse exacte de l'article « SLH Recruits for IT Help Desk Vishing Attacks » -->
+                            <a href="https://thehackernews.com/" target="_blank" rel="noopener noreferrer" class="veille-source-card" data-image="">
+                                <span class="veille-source-site">The Hacker News</span>
+                                <span class="veille-source-titre">SLH Recruits for IT Help Desk Vishing Attacks</span>
+                                <span class="veille-source-date">Février 2026</span>
+                                <span class="veille-source-resume" hidden></span>
+                            </a>
+
+                            <a href="https://www.bleepingcomputer.com/news/security/electronics-giant-foxconn-confirms-cyberattack-on-north-american-factories/" target="_blank" rel="noopener noreferrer" class="veille-source-card" data-image="">
+                                <span class="veille-source-site">BleepingComputer</span>
+                                <span class="veille-source-titre">Foxconn confirms cyberattack claimed by Nitrogen ransomware gang</span>
+                                <span class="veille-source-date">Mai 2026</span>
+                                <span class="veille-source-resume" hidden></span>
+                            </a>
+
+                        </div>
+                    </div>
+                </section>
+
+                <!-- CHAPITRE 4 -->
+                <section id="chapitre-4" class="veille-chapitre">
+                    <h2 class="veille-chapitre-titre">
+                        <span class="veille-chapitre-num">04</span>
+                        Sécurité Web &amp; Logic-level Vulnerabilities
+                    </h2>
+                    <p class="veille-chapitre-synthese">
+                        Focus sur les défauts de conception au niveau applicatif : de l'injection SQL sur les interfaces d'administration jusqu'aux failles de contrôle d'accès (Broken Access Control) permettant l'usurpation de session e-commerce.
+                    </p>
+
+                    <div class="veille-sources">
+                        <p class="veille-sources-label">📎 Sources clés</p>
+                        <div class="veille-source-cards">
+
+                            <a href="https://www.bleepingcomputer.com/news/security/critical-fortinet-forticlient-ems-flaw-now-exploited-in-attacks/" target="_blank" rel="noopener noreferrer" class="veille-source-card" data-image="">
+                                <span class="veille-source-site">BleepingComputer</span>
+                                <span class="veille-source-titre">Critical Fortinet FortiClient EMS SQL Injection Flaw</span>
+                                <span class="veille-source-date">Mars 2026</span>
+                                <span class="veille-source-resume" hidden></span>
+                            </a>
+
+                            <a href="https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-adobe-commerce-flaw-to-hijack-customer-accounts/" target="_blank" rel="noopener noreferrer" class="veille-source-card" data-image="">
+                                <span class="veille-source-site">BleepingComputer</span>
+                                <span class="veille-source-titre">Adobe Commerce / Magento Session Hijacking Flaw (CVE-2026-71362)</span>
+                                <span class="veille-source-date">Août 2026</span>
+                                <span class="veille-source-resume" hidden></span>
+                            </a>
+
+                        </div>
+                    </div>
+                </section>
+
+                <!-- CHAPITRE 5 -->
+                <section id="chapitre-5" class="veille-chapitre">
+                    <h2 class="veille-chapitre-titre">
+                        <span class="veille-chapitre-num">05</span>
+                        Supply Chain, Dépendances &amp; DevSecOps
+                    </h2>
+                    <p class="veille-chapitre-synthese">
+                        Étude des risques liés aux paquets tiers (NPM, PHP) et à la sécurisation des chaînes de déploiement continu (CI/CD) et dépôts de code source d'entreprise (GitLab).
+                    </p>
+
+                    <div class="veille-sources">
+                        <p class="veille-sources-label">📎 Sources clés</p>
+                        <div class="veille-source-cards">
+
+                            <a href="https://www.bleepingcomputer.com/news/security/new-npm-supply-chain-attack-self-spreads-to-steal-auth-tokens/" target="_blank" rel="noopener noreferrer" class="veille-source-card" data-image="">
+                                <span class="veille-source-site">BleepingComputer</span>
+                                <span class="veille-source-titre">Malicious NPM packages hijack developer accounts via auth tokens</span>
+                                <span class="veille-source-date">Avril 2026</span>
+                                <span class="veille-source-resume" hidden></span>
+                            </a>
+
+                            <a href="https://www.bleepingcomputer.com/news/security/php-ships-emergency-patches-for-critical-php2shell-flaws/" target="_blank" rel="noopener noreferrer" class="veille-source-card" data-image="">
+                                <span class="veille-source-site">BleepingComputer</span>
+                                <span class="veille-source-titre">PHP ships emergency patches for critical PHP2Shell flaws</span>
+                                <span class="veille-source-date">Octobre 2026</span>
+                                <span class="veille-source-resume" hidden></span>
+                            </a>
+
+                            <!-- ⚠️ LIEN À REMPLACER : ce lien mène à la page d'accueil du site, colle ici l'adresse exacte de l'article « GitLab Patches CVSS 10.0 Flaw » -->
+                            <a href="https://thehackernews.com/" target="_blank" rel="noopener noreferrer" class="veille-source-card" data-image="">
+                                <span class="veille-source-site">The Hacker News</span>
+                                <span class="veille-source-titre">GitLab Patches CVSS 10.0 Flaw (Remote Code Execution)</span>
+                                <span class="veille-source-date">Octobre 2026</span>
+                                <span class="veille-source-resume" hidden></span>
+                            </a>
+
+                        </div>
+                    </div>
+                </section>
+
+                <!-- SECTION OUTILS -->
+                <section id="outils" class="veille-chapitre">
+                    <h2 class="veille-chapitre-titre">
+                        <span class="veille-chapitre-num">🛠️</span>
+                        Mes outils de veille
+                    </h2>
+                    <div class="veille-outils-grid">
+
+                        <div class="veille-outil-card">
+                            <span class="veille-outil-icon">📰</span>
+                            <p class="veille-outil-nom">BleepingComputer</p>
+                            <p class="veille-outil-desc">Suivi quotidien des actualités sur les vulnérabilités applicatives et failles Zero-Day.</p>
+                        </div>
+
+                        <div class="veille-outil-card">
+                            <span class="veille-outil-icon">⚡</span>
+                            <p class="veille-outil-nom">The Hacker News</p>
+                            <p class="veille-outil-desc">Veille sur les attaques cyber complexes, le DevSecOps et l'ingénierie sociale.</p>
+                        </div>
+
+                        <div class="veille-outil-card">
+                            <span class="veille-outil-icon">🔔</span>
+                            <p class="veille-outil-nom">Google Alerts / Flux RSS</p>
+                            <p class="veille-outil-desc">Alertes automatisées sur les mots-clés : CVE, RCE, Prompt Injection, Supply Chain.</p>
+                        </div>
+
+                        <div class="veille-outil-card">
+                            <span class="veille-outil-icon">🛡️</span>
+                            <p class="veille-outil-nom">CISA &amp; Bulletin CERT</p>
+                            <p class="veille-outil-desc">Consultation des avis officiels de vulnérabilités exploitées activement.</p>
+                        </div>
+
+                    </div>
+                </section>
+
+            </div>
+        </div>
+
+    </main>
+
+    <!-- BOUTON RETOUR EN HAUT -->
+    <button class="veille-top-btn" onclick="window.scrollTo({top:0, behavior:'smooth'})" title="Retour en haut">↑</button>
+
+    <!-- ============================================================
+         FENÊTRE MODALE : une seule pour toute la page.
+         Le JS (veille.js) la remplit avec l'article cliqué.
+         ============================================================ -->
+    <div class="veille-modal" id="veille-modal" role="dialog" aria-modal="true" aria-labelledby="veille-modal-titre">
+        <div class="veille-modal-box">
+
+            <!-- Croix de fermeture (en haut à droite) -->
+            <button class="veille-modal-close" type="button" data-fermer aria-label="Fermer">✕</button>
+
+            <!-- Bannière de l'article -->
+            <div class="veille-modal-banner">
+                <img id="veille-modal-img" src="" alt="">
+            </div>
+
+            <!-- Titre, date et résumé -->
+            <div class="veille-modal-body">
+                <span class="veille-modal-site" id="veille-modal-site"></span>
+                <h2 class="veille-modal-titre" id="veille-modal-titre"></h2>
+                <p class="veille-modal-date" id="veille-modal-date"></p>
+                <div class="veille-modal-resume" id="veille-modal-resume"></div>
+            </div>
+
+            <!-- Boutons du bas -->
+            <div class="veille-modal-footer">
+                <a class="veille-modal-lien" id="veille-modal-lien" href="#" target="_blank" rel="noopener noreferrer">Voir l'article d'origine ↗</a>
+                <button class="veille-modal-fermer" type="button" data-fermer>Fermer</button>
+            </div>
+
+        </div>
+    </div>
+
+    <script src="veille.js"></script>
+
+</body>
+</html>

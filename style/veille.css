@@ -1,0 +1,583 @@
+/* ============================================
+   VEILLE.CSS — Page veille informationnelle
+   Thème : Solarpunk (sable + vert forêt)
+   ============================================ */
+
+.page-veille {
+    align-items: flex-start;
+    padding-top: 20px;
+}
+
+/* Zone principale */
+.veille-main {
+    width: 100%;
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 2rem 20px 6rem;
+    box-sizing: border-box;
+}
+
+/* Bouton retour */
+.veille-retour {
+    display: inline-block;
+    font-size: 13px;
+    color: #4f6d7a;
+    text-decoration: none;
+    margin-bottom: 2rem;
+    transition: color 0.2s;
+}
+.veille-retour:hover { color: #1b4332; }
+
+/* --- INTRO --- */
+.veille-intro {
+    margin-bottom: 3rem;
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+.veille-intro h1 {
+    font-size: 2.5rem;
+    color: #1b4332;
+    margin: 0 0 1rem;
+}
+
+/* Blocs définition et sujet */
+.veille-bloc {
+    background: rgba(27, 67, 50, 0.04);
+    border: 1px solid rgba(27, 67, 50, 0.12);
+    border-radius: 16px;
+    padding: 1.5rem 2rem;
+}
+
+.veille-bloc h2 {
+    font-size: 1.1rem;
+    color: #1b4332;
+    font-weight: 600;
+    margin: 0 0 0.75rem;
+}
+
+.veille-bloc p {
+    font-size: 14px;
+    color: #3d4744;
+    line-height: 1.7;
+    margin: 0;
+    max-width: none;
+}
+
+/* Bloc sujet */
+.veille-sujet { border-left: 4px solid #40916c; }
+
+.veille-sujet-titre {
+    font-size: 1.1rem !important;
+    font-weight: 700 !important;
+    color: #1b4332 !important;
+    margin-bottom: 6px !important;
+}
+
+.veille-problematique {
+    font-size: 15px !important;
+    font-style: italic;
+    color: #4f6d7a !important;
+    margin-bottom: 10px !important;
+}
+
+/* --- LAYOUT CORPS : sommaire + chapitres --- */
+.veille-body {
+    display: grid;
+    grid-template-columns: 200px 1fr;
+    gap: 3rem;
+    align-items: start;
+}
+
+/* --- SOMMAIRE --- */
+.veille-sommaire {
+    position: sticky;
+    top: 90px;
+    background: rgba(27, 67, 50, 0.04);
+    border: 1px solid rgba(27, 67, 50, 0.12);
+    border-radius: 14px;
+    padding: 1.2rem;
+}
+
+.veille-sommaire-titre {
+    font-size: 11px;
+    font-weight: 600;
+    color: #4f6d7a;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin: 0 0 0.75rem;
+}
+
+.veille-sommaire-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.veille-sommaire-list li a {
+    font-size: 13px;
+    color: #3d4744;
+    text-decoration: none;
+    display: block;
+    padding: 4px 8px;
+    border-radius: 8px;
+    transition: 0.2s;
+}
+.veille-sommaire-list li a:hover {
+    background: #d8f3dc;
+    color: #1b4332;
+}
+
+/* --- CHAPITRES --- */
+.veille-chapitres {
+    display: flex;
+    flex-direction: column;
+    gap: 3rem;
+}
+
+.veille-chapitre {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+/* Titre de chapitre avec numéro */
+.veille-chapitre-titre {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-size: 1.3rem;
+    color: #1b4332;
+    font-weight: 700;
+    margin: 0;
+    padding-bottom: 0.75rem;
+    border-bottom: 1px solid rgba(27, 67, 50, 0.12);
+}
+
+.veille-chapitre-num {
+    font-size: 13px;
+    font-weight: 700;
+    color: #40916c;
+    background: #eaf3de;
+    padding: 4px 10px;
+    border-radius: 20px;
+    flex-shrink: 0;
+}
+
+.veille-chapitre-synthese {
+    font-size: 14px;
+    color: #3d4744;
+    line-height: 1.7;
+    margin: 0;
+    max-width: none;
+}
+
+/* Sources */
+.veille-sources {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.veille-sources-label {
+    font-size: 11px;
+    font-weight: 600;
+    color: #4f6d7a;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin: 0;
+}
+
+.veille-source-cards {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.veille-source-card {
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
+    padding: 10px 14px;
+    background: rgba(27, 67, 50, 0.03);
+    border: 1px solid rgba(27, 67, 50, 0.12);
+    border-radius: 12px;
+    text-decoration: none;
+    transition: 0.2s;
+    min-width: 180px;
+    max-width: 260px;
+    flex: 1;
+}
+.veille-source-card:hover {
+    background: #d8f3dc;
+    border-color: #40916c;
+}
+
+.veille-source-site {
+    font-size: 10px;
+    font-weight: 600;
+    color: #40916c;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.veille-source-titre {
+    font-size: 13px;
+    color: #1b4332;
+    font-weight: 500;
+    line-height: 1.4;
+}
+
+.veille-source-date {
+    font-size: 11px;
+    color: #4f6d7a;
+}
+
+/* --- OUTILS --- */
+.veille-outils-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1rem;
+}
+
+.veille-outil-card {
+    background: rgba(27, 67, 50, 0.04);
+    border: 1px solid rgba(27, 67, 50, 0.12);
+    border-radius: 14px;
+    padding: 1.2rem;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    text-align: center;
+    transition: 0.2s;
+}
+.veille-outil-card:hover {
+    background: #d8f3dc;
+    border-color: #40916c;
+}
+
+.veille-outil-icon { font-size: 1.8rem; }
+
+.veille-outil-nom {
+    font-size: 14px;
+    font-weight: 600;
+    color: #1b4332;
+    margin: 0;
+}
+
+.veille-outil-desc {
+    font-size: 12px;
+    color: #4f6d7a;
+    line-height: 1.5;
+    margin: 0;
+    max-width: none;
+}
+
+/* --- BOUTON RETOUR EN HAUT --- */
+.veille-top-btn {
+    position: fixed;
+    bottom: 2rem;
+    right: 2rem;
+    width: 42px;
+    height: 42px;
+    border-radius: 50%;
+    background: #1b4332;
+    color: #d8f3dc;
+    border: none;
+    font-size: 18px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 4px 12px rgba(27, 67, 50, 0.3);
+    transition: 0.2s;
+    z-index: 500;
+}
+.veille-top-btn:hover {
+    background: #40916c;
+    transform: translateY(-2px);
+}
+
+
+
+/* ============================================================
+   VIGNETTES D'ARTICLES — ajouts pour la fenêtre modale
+   ============================================================ */
+
+/* Le résumé est dans la vignette mais ne s'affiche que dans la fenêtre */
+.veille-source-resume { display: none; }
+
+.veille-source-card { cursor: pointer; }
+.veille-source-card:focus-visible,
+.veille-modal-close:focus-visible,
+.veille-modal-lien:focus-visible,
+.veille-modal-fermer:focus-visible {
+    outline: 2px solid #40916c;
+    outline-offset: 2px;
+}
+
+
+/* ============================================================
+   FENÊTRE MODALE
+   ============================================================ */
+
+/* Pendant que la fenêtre est ouverte, la page derrière ne défile plus */
+body.veille-modale-ouverte { overflow: hidden; }
+
+/* Fond assombri + légèrement flouté (on devine la page derrière) */
+.veille-modal {
+    position: fixed;
+    inset: 0;
+    z-index: 2000;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    box-sizing: border-box;
+    background: rgba(27, 67, 50, 0.45);
+    -webkit-backdrop-filter: blur(6px);
+    backdrop-filter: blur(6px);
+
+    /* Cachée par défaut, apparaît en fondu */
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+    transition: opacity 0.3s ease, visibility 0.3s ease;
+}
+.veille-modal.ouverte {
+    opacity: 1;
+    visibility: visible;
+    pointer-events: auto;
+}
+
+/* La fenêtre elle-même : centrée, jamais plein écran */
+.veille-modal-box {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    max-width: 640px;
+    max-height: 88vh;
+    max-height: 88dvh;
+    overflow: hidden;
+    background: #f5f2ec;
+    border: 1px solid rgba(27, 67, 50, 0.15);
+    border-radius: 20px;
+    box-shadow: 0 24px 60px rgba(27, 67, 50, 0.3);
+
+    /* Petit glissement vers le haut à l'ouverture */
+    transform: translateY(16px) scale(0.98);
+    transition: transform 0.3s ease;
+}
+.veille-modal.ouverte .veille-modal-box { transform: none; }
+
+/* Les attributs "hidden" doivent rester respectés dans la fenêtre */
+.veille-modal [hidden] { display: none !important; }
+
+/* Croix en haut à droite (ronde, lisible même sur une image) */
+.veille-modal-close {
+    position: absolute;
+    top: 12px;
+    right: 12px;
+    z-index: 2;
+    width: 34px;
+    height: 34px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0;
+    font-size: 16px;
+    line-height: 1;
+    color: #1b4332;
+    background: rgba(245, 242, 236, 0.92);
+    border: 1px solid rgba(27, 67, 50, 0.2);
+    border-radius: 50%;
+    cursor: pointer;
+    transition: 0.2s;
+}
+.veille-modal-close:hover { background: #d8f3dc; border-color: #40916c; }
+
+/* Bannière */
+.veille-modal-banner {
+    flex-shrink: 0;
+    height: 200px;
+    background: #d8f3dc;
+}
+.veille-modal-banner img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+/* Pas d'image (ou image introuvable) : on retire la bannière */
+.veille-modal-box.sans-image .veille-modal-banner { display: none; }
+
+/* Texte : c'est cette zone qui défile si le résumé est long */
+.veille-modal-body {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    padding: 1.5rem 1.75rem 1rem;
+    overflow-y: auto;
+}
+/* Sans bannière, on laisse la place à la croix */
+.veille-modal-box.sans-image .veille-modal-body { padding-top: 3.25rem; }
+
+.veille-modal-site {
+    font-size: 11px;
+    font-weight: 600;
+    color: #40916c;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.veille-modal-titre {
+    margin: 0;
+    font-size: 1.35rem;
+    font-weight: 700;
+    line-height: 1.3;
+    color: #1b4332;
+}
+
+.veille-modal-date {
+    margin: 0;
+    max-width: none;
+    font-size: 12px;
+    line-height: 1.4;
+    color: #4f6d7a;
+}
+
+.veille-modal-resume {
+    margin-top: 0.75rem;
+    font-size: 14px;
+    line-height: 1.7;
+    color: #3d4744;
+}
+
+/* Boutons du bas */
+.veille-modal-footer {
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 10px;
+    padding: 1rem 1.75rem 1.25rem;
+    border-top: 1px solid rgba(27, 67, 50, 0.12);
+}
+
+.veille-modal-lien,
+.veille-modal-fermer {
+    font-family: inherit;
+    font-size: 13px;
+    font-weight: 500;
+    padding: 9px 20px;
+    border-radius: 20px;
+    cursor: pointer;
+    text-decoration: none;
+    transition: 0.2s;
+}
+
+/* Bouton principal (plein) */
+.veille-modal-lien {
+    color: #d8f3dc;
+    background: #1b4332;
+    border: 1px solid #1b4332;
+}
+.veille-modal-lien:hover { background: #40916c; border-color: #40916c; }
+
+/* Bouton secondaire (contour) — reste à droite même si l'autre est caché */
+.veille-modal-fermer {
+    margin-left: auto;
+    color: #1b4332;
+    background: transparent;
+    border: 1px solid #40916c;
+}
+.veille-modal-fermer:hover { background: #d8f3dc; }
+
+
+/* ============================================================
+   RESPONSIVE — page veille
+   ============================================================ */
+
+/* Tablette : le sommaire rétrécit un peu */
+@media (max-width: 900px) {
+    .veille-body {
+        grid-template-columns: 170px minmax(0, 1fr);
+        gap: 2rem;
+    }
+}
+
+/* Petite tablette : le sommaire passe AU-DESSUS des chapitres */
+@media (max-width: 800px) {
+    .veille-body {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 2rem;
+    }
+
+    /* Plus de colonne collante : le sommaire devient une rangée de pastilles */
+    .veille-sommaire { position: static; }
+    .veille-sommaire-list {
+        flex-direction: row;
+        flex-wrap: wrap;
+        gap: 6px;
+    }
+    .veille-sommaire-list li a {
+        padding: 6px 12px;
+        border: 1px solid rgba(27, 67, 50, 0.2);
+        border-radius: 20px;
+    }
+
+    .veille-outils-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
+/* Téléphone */
+@media (max-width: 600px) {
+    .page-veille { padding-top: 8px; }
+
+    .veille-main { padding: 1rem 16px 5rem; }
+    .veille-intro h1 { font-size: 1.9rem; }
+    .veille-bloc { padding: 1.25rem; }
+
+    .veille-chapitres { gap: 2.25rem; }
+    .veille-chapitre-titre { font-size: 1.1rem; }
+
+    /* Les vignettes d'articles prennent toute la largeur */
+    .veille-source-card {
+        flex: 1 1 100%;
+        min-width: 0;
+        max-width: none;
+    }
+
+    .veille-top-btn { bottom: 1rem; right: 1rem; }
+
+    /* Fenêtre modale */
+    .veille-modal { padding: 12px; }
+    .veille-modal-banner { height: 150px; }
+    .veille-modal-body { padding: 1.25rem 1.25rem 0.75rem; }
+    .veille-modal-box.sans-image .veille-modal-body { padding-top: 3.25rem; }
+    .veille-modal-titre { font-size: 1.2rem; }
+
+    /* Boutons l'un sous l'autre, pleine largeur */
+    .veille-modal-footer {
+        flex-direction: column;
+        align-items: stretch;
+        padding: 1rem 1.25rem 1.25rem;
+    }
+    .veille-modal-lien,
+    .veille-modal-fermer {
+        margin-left: 0;
+        padding: 11px 20px;
+        text-align: center;
+    }
+}
+
+/* Très petits téléphones : outils en une colonne */
+@media (max-width: 420px) {
+    .veille-outils-grid { grid-template-columns: minmax(0, 1fr); }
+}
