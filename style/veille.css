@@ -636,7 +636,7 @@ body.veille-modale-ouverte { overflow: hidden; }
 }
 
 /* Outils : version à 2 cartes + liens cliquables */
-.veille-outils-grid--duo { grid-template-columns: repeat(2, 1fr); }
+.veille-outils-grid--solo { grid-template-columns: minmax(0, 520px); justify-content: center; }
 
 .veille-outil-liens {
     display: flex;
@@ -657,7 +657,3 @@ body.veille-modale-ouverte { overflow: hidden; }
     transition: 0.2s;
 }
 .veille-outil-liens a:hover { background: #40916c; color: #fff; }
-
-@media (max-width: 800px) {
-    .veille-outils-grid--duo { grid-template-columns: 1fr; }
-}
