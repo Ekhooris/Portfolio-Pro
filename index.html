@@ -162,6 +162,7 @@
             <!-- EN-TÊTE : poste, entreprise, lieu, dates -->
             <div class="stage-header">
                 <div class="stage-header-main">
+                    <span class="stage-numero">Stage 1</span>
                     <h2 class="stage-poste">Développeuse Web / Application</h2>
                     <p class="stage-entreprise">École Nationale de Commerce (ENC Bessières)</p>
                 </div>
@@ -248,6 +249,124 @@
                 <a href="pdf/Rapport de stage.pdf" download target="_blank" class="stage-rapport-btn">
                     ⬇ Consulter le rapport de stage (PDF)
                 </a>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- STAGE 2 : site alumni (Django) -->
+    <div class="stage stage-suite">
+        <div class="stage-card">
+
+            <div class="stage-header">
+                <div class="stage-header-main">
+                    <span class="stage-numero">Stage 2</span>
+                    <h2 class="stage-poste">Développeuse Web : site alumni (Django)</h2>
+                    <p class="stage-entreprise">ENC Bessières</p>
+                </div>
+                <div class="stage-header-meta">
+                    <span class="stage-meta-item">📍 Paris 17</span>
+                    <span class="stage-meta-item">📅 Du 09/11/2026 au 18/12/2026 · 6 semaines</span>
+                </div>
+            </div>
+
+            <div class="stage-divider"></div>
+
+            <div class="stage-section">
+                <h3 class="stage-section-title">Contexte</h3>
+                <p class="stage-text">
+                    Création du site des anciens élèves (alumni) de l'établissement, développé en interne par une équipe de 6 stagiaires, chacun responsable d'un domaine, avec un professeur qui fait office de chef de projet technique. Le site reprend les données de Datalumni (importées par un autre membre de l'équipe). Je me suis occupée de la vie du site : blog, articles, fil d'actualité, commentaires et modération.
+                </p>
+            </div>
+
+            <div class="stage-section">
+                <h3 class="stage-section-title">Missions &amp; Réalisations</h3>
+                <ul class="stage-missions">
+
+                    <li class="stage-mission-item">
+                        <div class="stage-mission-header">
+                            <span class="stage-mission-title">Articles et pages libres avec éditeur de texte riche</span>
+                            <button class="stage-mission-btn" onclick="toggleMission(this)">+ Détail</button>
+                        </div>
+                        <p class="stage-mission-desc" style="display:none;">
+                            Création des pages du site permettant aux membres d'écrire un article, ainsi que des pages libres, à l'aide d'un éditeur de texte riche (django-prose-editor). Le HTML saisi est nettoyé avec la bibliothèque nh3 pour se protéger des failles XSS.
+                        </p>
+                    </li>
+
+                    <li class="stage-mission-item">
+                        <div class="stage-mission-header">
+                            <span class="stage-mission-title">Fil d'actualité : posts, commentaires, signalements, J'aime</span>
+                            <button class="stage-mission-btn" onclick="toggleMission(this)">+ Détail</button>
+                        </div>
+                        <p class="stage-mission-desc" style="display:none;">
+                            Développement côté membres des pages pour publier, modifier et supprimer un post, commenter, signaler un contenu et aimer, avec des gabarits Django (HTML) et un peu de htmx pour les interactions.
+                        </p>
+                    </li>
+
+                    <li class="stage-mission-item">
+                        <div class="stage-mission-header">
+                            <span class="stage-mission-title">Modération via l'administration Django</span>
+                            <button class="stage-mission-btn" onclick="toggleMission(this)">+ Détail</button>
+                        </div>
+                        <p class="stage-mission-desc" style="display:none;">
+                            Personnalisation du back-office de Django plutôt que création de pages dédiées : actions pour retirer un article, un post ou un commentaire (le contenu est masqué et non supprimé, et l'action est notée dans l'historique), liste des signalements triée par nombre de signalements avec lien vers l'article, champs en lecture seule pour ne pas réécrire ce qu'un membre a écrit, et liste noire de mots interdits modifiable par l'équipe.
+                        </p>
+                    </li>
+
+                    <li class="stage-mission-item">
+                        <div class="stage-mission-header">
+                            <span class="stage-mission-title">Stockage sécurisé des images</span>
+                            <button class="stage-mission-btn" onclick="toggleMission(this)">+ Détail</button>
+                        </div>
+                        <p class="stage-mission-desc" style="display:none;">
+                            Mise en place d'un formulaire d'administration qui vérifie et nettoie les images envoyées (contrôle de la taille, suppression des données EXIF) à l'aide de Pillow.
+                        </p>
+                    </li>
+
+                    <li class="stage-mission-item">
+                        <div class="stage-mission-header">
+                            <span class="stage-mission-title">Page d'accueil (une partie)</span>
+                            <button class="stage-mission-btn" onclick="toggleMission(this)">+ Détail</button>
+                        </div>
+                        <p class="stage-mission-desc" style="display:none;">
+                            Réalisation d'une partie de la page d'accueil du site, en réutilisant les classes CSS écrites par un autre membre de l'équipe.
+                        </p>
+                    </li>
+
+                    <li class="stage-mission-item">
+                        <div class="stage-mission-header">
+                            <span class="stage-mission-title">Travail en équipe : Git, revues et intégration continue</span>
+                            <button class="stage-mission-btn" onclick="toggleMission(this)">+ Détail</button>
+                        </div>
+                        <p class="stage-mission-desc" style="display:none;">
+                            Organisation par issues et pull requests sur GitHub : chaque pull request est relue par un autre stagiaire, puis le professeur fusionne dans main lors de deux séances par semaine. Résolution des conflits en fusionnant main dans ma branche. Qualité contrôlée par des tests automatisés Django, Ruff (style du code) et GitHub Actions (intégration continue).
+                        </p>
+                    </li>
+
+                </ul>
+            </div>
+
+            <div class="stage-section">
+                <h3 class="stage-section-title">Environnement technique</h3>
+                <div class="stage-stack">
+                    <span class="stage-badge b-dev">Python 3.13</span>
+                    <span class="stage-badge b-dev">Django</span>
+                    <span class="stage-badge b-dev">HTML (gabarits Django)</span>
+                    <span class="stage-badge b-dev">htmx</span>
+                    <span class="stage-badge b-dev">django-prose-editor</span>
+                    <span class="stage-badge b-dev">Pillow</span>
+                    <span class="stage-badge b-bdd">PostgreSQL</span>
+                    <span class="stage-badge b-tools">Docker Compose</span>
+                    <span class="stage-badge b-tools">Mailpit</span>
+                    <span class="stage-badge b-tools">PyCharm</span>
+                    <span class="stage-badge b-tools">Git / GitHub</span>
+                    <span class="stage-badge b-tools">GitHub Actions</span>
+                    <span class="stage-badge b-tools">Ruff</span>
+                    <span class="stage-badge b-tools">Tests Django</span>
+                    <span class="stage-badge b-sec">nh3 (anti-XSS)</span>
+                    <span class="stage-badge b-sec">RGAA</span>
+                    <span class="stage-badge b-sec">RGPD</span>
+                </div>
             </div>
 
         </div>
@@ -452,9 +571,9 @@
     </div>
 
     <!-- Fichier JS externe (machine à écrire + filtres compétences) -->
+    <canvas id="solarpunk-bg"></canvas>
     <script src="script.js"></script>
 
-    <canvas id="solarpunk-bg"></canvas>
 
 </body>
 </html>

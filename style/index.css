@@ -1332,3 +1332,24 @@ p {
     }
     .nav-menu button:hover::before { opacity: 0; font-size: 0; }
 }
+/* --- STAGES : étiquette + 2e carte --- */
+.stage-numero {
+    display: inline-block;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: #40916c;
+    background: #d8f3dc;
+    border-radius: 999px;
+    padding: 3px 10px;
+    margin-bottom: 8px;
+}
+
+/* La 2e carte suit la 1re sans répéter le grand espace de la section */
+.stage.stage-suite {
+    min-height: 0;
+    padding-top: 0;
+}
+
+.stage-badge.b-sec { background: #faeeda; color: #633806; }
