@@ -73,7 +73,7 @@ const skillsData = {
         contexte: 'Abordé en cours de programmation orientée objet lors de la première année de BTS.'
     },
     'Python': {
-        niveau: 'Intermédiaire',
+        niveau: 'Débutant',
         savoir: 'Manipuler des variables, boucles, fonctions, fichiers et structures de données. Notions de POO.',
         contexte: 'Étudié en cours et via la certification Cisco Python Essentials.',
         projets: [{ nom: 'Stage 2 : site alumni', url: 'projet/projet_stageAlumni.html' }]
@@ -85,7 +85,7 @@ const skillsData = {
         projets: [{ nom: 'Mon Portfolio', url: 'projet/projet_Portfolio.html' }]
     },
     'HTML / CSS': {
-        niveau: 'Avancé',
+        niveau: 'Intermédiaire',
         savoir: 'Structurer des pages web sémantiques, créer des layouts avec Flexbox et Grid, intégrer des animations CSS.',
         contexte: 'Pratiqué régulièrement depuis le début de la formation, notamment sur ce portfolio.',
         projets: [{ nom: 'Mon Portfolio', url: 'projet/projet_Portfolio.html' }]
@@ -106,6 +106,12 @@ const skillsData = {
         savoir: 'Utiliser l\'autocomplétion intelligente, le débogueur et les outils de refactoring.',
         contexte: 'Utilisé pour les projets PHP en cours.'
     },
+    'PyCharm': {
+        niveau: 'Intermédiaire',
+        savoir: 'Ouvrir et exécuter un projet Python, utiliser le débogueur et l\'intégration Git.',
+        contexte: 'Environnement utilisé pendant mon second stage, sur le site alumni.',
+        projets: [{ nom: 'Stage 2 : site alumni', url: 'projet/projet_stageAlumni.html' }]
+    },
     'Eclipse': {
         niveau: 'Notions',
         savoir: 'Créer et exécuter des projets Java simples.',
@@ -121,11 +127,6 @@ const skillsData = {
         niveau: 'Intermédiaire',
         savoir: 'Configurer un environnement local Apache/PHP/MySQL, gérer des virtual hosts.',
         contexte: 'Environnement de développement local utilisé pour les projets PHP.'
-    },
-    'Cisco Packet Tracer': {
-        niveau: 'Notions',
-        savoir: 'Simuler des réseaux simples, configurer des routeurs et switches de base.',
-        contexte: 'Utilisé en cours de réseau lors du Bloc 3.'
     },
     'BurpSuite': {
         niveau: 'Notions',
