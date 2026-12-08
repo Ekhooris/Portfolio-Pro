@@ -64,7 +64,8 @@ const skillsData = {
     'PHP': {
         niveau: 'Intermédiaire',
         savoir: 'Créer des pages dynamiques, manipuler des formulaires, interagir avec une base de données MySQL, structurer une application en MVC.',
-        contexte: 'Utilisé en cours de développement web et lors de projets scolaires avec le framework MVC maison.'
+        contexte: 'Utilisé en cours de développement web et lors de projets scolaires avec le framework MVC maison.',
+        projets: [{ nom: 'Mini Nagios', url: 'projet/projet_MiniNagios.html' }, { nom: 'Stage 1 : inscription ENC', url: 'projet/projet_stageENC.html' }]
     },
     'Java': {
         niveau: 'Notions',
@@ -74,22 +75,26 @@ const skillsData = {
     'Python': {
         niveau: 'Intermédiaire',
         savoir: 'Manipuler des variables, boucles, fonctions, fichiers et structures de données. Notions de POO.',
-        contexte: 'Étudié en cours et via la certification Cisco Python Essentials.'
+        contexte: 'Étudié en cours et via la certification Cisco Python Essentials.',
+        projets: [{ nom: 'Stage 2 : site alumni', url: 'projet/projet_stageAlumni.html' }]
     },
     'JavaScript': {
         niveau: 'Débutant',
         savoir: 'Manipuler le DOM, gérer des événements, faire des animations simples.',
-        contexte: 'Utilisé pour les interactions frontend dans les projets web.'
+        contexte: 'Utilisé pour les interactions frontend dans les projets web.',
+        projets: [{ nom: 'Mon Portfolio', url: 'projet/projet_Portfolio.html' }]
     },
     'HTML / CSS': {
         niveau: 'Avancé',
         savoir: 'Structurer des pages web sémantiques, créer des layouts avec Flexbox et Grid, intégrer des animations CSS.',
-        contexte: 'Pratiqué régulièrement depuis le début de la formation, notamment sur ce portfolio.'
+        contexte: 'Pratiqué régulièrement depuis le début de la formation, notamment sur ce portfolio.',
+        projets: [{ nom: 'Mon Portfolio', url: 'projet/projet_Portfolio.html' }]
     },
     'MySQL': {
         niveau: 'Intermédiaire',
         savoir: 'Créer des tables, écrire des requêtes SELECT, INSERT, UPDATE, DELETE, faire des jointures simples.',
-        contexte: 'Utilisé dans les projets scolaires en lien avec le développement PHP.'
+        contexte: 'Utilisé dans les projets scolaires en lien avec le développement PHP.',
+        projets: [{ nom: 'Mini Nagios', url: 'projet/projet_MiniNagios.html' }, { nom: 'Stage 1 : inscription ENC', url: 'projet/projet_stageENC.html' }]
     },
     'VS Code': {
         niveau: 'Avancé',
@@ -109,7 +114,8 @@ const skillsData = {
     'Git / GitHub': {
         niveau: 'Intermédiaire',
         savoir: 'Initialiser un dépôt, committer, pusher, gérer des branches simples.',
-        contexte: 'Utilisé pour versionner ce portfolio et les projets scolaires.'
+        contexte: 'Utilisé pour versionner ce portfolio et les projets scolaires.',
+        projets: [{ nom: 'Stage 2 : site alumni', url: 'projet/projet_stageAlumni.html' }, { nom: 'Mon Portfolio', url: 'projet/projet_Portfolio.html' }]
     },
     'Laragon': {
         niveau: 'Intermédiaire',
@@ -126,7 +132,60 @@ const skillsData = {
         savoir: 'Intercepter des requêtes HTTP, analyser des vulnérabilités web basiques.',
         contexte: 'Découvert en cours de sensibilisation à la sécurité web.'
     },
-    
+    'Django': {
+        niveau: 'En cours d\'acquisition',
+        savoir: 'Développer des pages avec les gabarits Django, personnaliser l\'interface d\'administration (actions de modération, champs en lecture seule) et gérer les contenus des utilisateurs.',
+        contexte: 'Découvert pendant mon second stage, sur le site alumni, en équipe de 6.',
+        projets: [{ nom: 'Stage 2 : site alumni', url: 'projet/projet_stageAlumni.html' }]
+    },
+    'Expressions régulières': {
+        niveau: 'Débutant',
+        savoir: 'Valider le format d\'un mot de passe avec une expression régulière (un motif à respecter).',
+        contexte: 'Vu en cours de cybersécurité (bloc 3) et appliqué dans Mini Nagios.',
+        projets: [{ nom: 'Mini Nagios', url: 'projet/projet_MiniNagios.html' }]
+    },
+    'PostgreSQL': {
+        niveau: 'En cours d\'acquisition',
+        savoir: 'Utiliser une base PostgreSQL pour un projet et migrer une base depuis MySQL.',
+        contexte: 'Utilisé dans Mini Nagios (bloc 3) et sur le site alumni pendant mon second stage.',
+        projets: [{ nom: 'Mini Nagios', url: 'projet/projet_MiniNagios.html' }, { nom: 'Stage 2 : site alumni', url: 'projet/projet_stageAlumni.html' }]
+    },
+    'Modélisation de données': {
+        niveau: 'Débutant',
+        savoir: 'Concevoir le modèle de données d\'une application avant de créer les tables.',
+        contexte: 'Vu en cours de cybersécurité (bloc 3) et appliqué dans Mini Nagios.',
+        projets: [{ nom: 'Mini Nagios', url: 'projet/projet_MiniNagios.html' }]
+    },
+    'Docker': {
+        niveau: 'En cours d\'acquisition',
+        savoir: 'Lancer un projet avec Docker et Docker Compose (site, base de données, serveur de mails de test).',
+        contexte: 'Utilisé dans Mini Nagios (bloc 3) et sur le site alumni pendant mon second stage.',
+        projets: [{ nom: 'Mini Nagios', url: 'projet/projet_MiniNagios.html' }, { nom: 'Stage 2 : site alumni', url: 'projet/projet_stageAlumni.html' }]
+    },
+    'Hachage des mots de passe': {
+        niveau: 'Débutant',
+        savoir: 'Ne pas conserver les mots de passe en clair : les stocker hachés et vérifier la connexion en comparant le haché.',
+        contexte: 'Vu en cours de cybersécurité (bloc 3) et appliqué dans Mini Nagios.',
+        projets: [{ nom: 'Mini Nagios', url: 'projet/projet_MiniNagios.html' }]
+    },
+    'Prévention des injections SQL': {
+        niveau: 'Débutant',
+        savoir: 'Se protéger des injections SQL, notamment avec des requêtes préparées (PDO).',
+        contexte: 'Vu en cours de cybersécurité (bloc 3) et appliqué dans Mini Nagios.',
+        projets: [{ nom: 'Mini Nagios', url: 'projet/projet_MiniNagios.html' }]
+    },
+    'Journalisation': {
+        niveau: 'Débutant',
+        savoir: 'Garder une trace des événements et des actions d\'une application.',
+        contexte: 'Vu en cours de cybersécurité (bloc 3) et appliqué dans Mini Nagios.',
+        projets: [{ nom: 'Mini Nagios', url: 'projet/projet_MiniNagios.html' }]
+    },
+    'Droits et sécurité': {
+        niveau: 'Débutant',
+        savoir: 'Limiter l\'accès aux données et aux fonctions selon les droits de chaque utilisateur.',
+        contexte: 'Vu en cours de cybersécurité (bloc 3) et appliqué dans Mini Nagios.',
+        projets: [{ nom: 'Mini Nagios', url: 'projet/projet_MiniNagios.html' }]
+    },
 };
 
 /* Ouvre le panneau détail d'une compétence */
@@ -139,6 +198,22 @@ function openSkillDetail(skillName) {
     document.getElementById('skill-detail-niveau').textContent  = data.niveau;
     document.getElementById('skill-detail-savoir').textContent  = data.savoir;
     document.getElementById('skill-detail-contexte').textContent = data.contexte;
+
+    /* "Utilisé dans" : liens vers les projets (bloc masqué s'il n'y en a pas) */
+    const blocProjets = document.getElementById('skill-detail-projets-bloc');
+    const listeProjets = document.getElementById('skill-detail-projets');
+    listeProjets.innerHTML = '';
+    if (data.projets && data.projets.length) {
+        data.projets.forEach(p => {
+            const a = document.createElement('a');
+            a.href = p.url;
+            a.textContent = p.nom;
+            listeProjets.appendChild(a);
+        });
+        blocProjets.style.display = '';
+    } else {
+        blocProjets.style.display = 'none';
+    }
 
     /* Active le badge cliqué */
     document.querySelectorAll('.badge').forEach(b => {

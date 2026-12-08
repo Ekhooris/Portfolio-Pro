@@ -1353,3 +1353,23 @@ p {
 }
 
 .stage-badge.b-sec { background: #faeeda; color: #633806; }
+
+
+/* --- Panneau compétence : liens « Utilisé dans » --- */
+.skill-detail-liens {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+}
+.skill-detail-liens a {
+    font-size: 12px;
+    font-weight: 600;
+    color: #1b4332;
+    text-decoration: none;
+    background: #d8f3dc;
+    border: 1px solid #40916c;
+    border-radius: 999px;
+    padding: 3px 10px;
+    transition: 0.2s;
+}
+.skill-detail-liens a:hover { background: #40916c; color: #fff; }
