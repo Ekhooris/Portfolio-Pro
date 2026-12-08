@@ -53,9 +53,12 @@
                 <p>Le projet a été repris en cours de cybersécurité pour y appliquer les notions vues en bloc 3 :</p>
                 <ul class="projet-detail-list">
                     <li>Passage de la base MySQL à PostgreSQL, et lancement du projet avec Docker.</li>
-                    <li>Hachage des mots de passe : ils ne sont plus conservés en clair, et à la connexion on compare le haché du mot de passe saisi avec celui enregistré.</li>
-                    <li>Validation du format des mots de passe avec une expression régulière (un motif à respecter).</li>
-                    <li>Notions du cours appliquées au projet : journalisation, droits et sécurité, protection contre les injections et modélisation des données.</li>
+                    <li>Hachage des mots de passe avec Argon2id (<code>password_hash</code> / <code>password_verify</code>), et politique de mot de passe vérifiée par une expression régulière.</li>
+                    <li>Connexion protégée contre l'énumération de comptes : un hash leurre est comparé même si l'e-mail n'existe pas, et le message d'erreur reste identique.</li>
+                    <li>Journalisation des événements (connexion, échec, accès refusé) dans une table dédiée, sans jamais enregistrer de mot de passe.</li>
+                    <li>Moindre privilège : un compte PostgreSQL pour l'application et un compte d'audit en lecture seule, le journal n'acceptant que l'ajout et la lecture.</li>
+                    <li>Modèle de droits (fonction, opération, table, association <code>autorise</code>) interrogé par une méthode <code>possedeDroit()</code>.</li>
+                    <li>Requêtes préparées PDO pour les accès à la base, avec une démonstration d'injection SQL isolée dans un dossier de cours.</li>
                     <li>Les déclencheurs (triggers) ont été étudiés en cours mais ne sont pas encore intégrés au projet.</li>
                 </ul>
 
