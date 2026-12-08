@@ -152,8 +152,8 @@ const skillsData = {
         projets: [{ nom: 'Mini Nagios', url: 'projet/projet_MiniNagios.html' }, { nom: 'Stage 2 : site alumni', url: 'projet/projet_stageAlumni.html' }]
     },
     'Modélisation de données': {
-        niveau: 'Débutant',
-        savoir: 'Concevoir le modèle de données d\'une application avant de créer les tables.',
+        niveau: 'Notions',
+        savoir: 'Comprendre les cardinalités, les clés primaires et étrangères, les tables d\'association et les règles ON DELETE (CASCADE, RESTRICT, SET NULL).',
         contexte: 'Vu en cours de cybersécurité (bloc 3) et appliqué dans Mini Nagios.',
         projets: [{ nom: 'Mini Nagios', url: 'projet/projet_MiniNagios.html' }]
     },
@@ -165,25 +165,25 @@ const skillsData = {
     },
     'Hachage des mots de passe': {
         niveau: 'Débutant',
-        savoir: 'Ne pas conserver les mots de passe en clair : les stocker hachés et vérifier la connexion en comparant le haché.',
+        savoir: 'Hacher les mots de passe avec Argon2id (password_hash / password_verify), imposer une politique de mot de passe par expression régulière et limiter l\'énumération de comptes à la connexion (hash leurre, message identique).',
         contexte: 'Vu en cours de cybersécurité (bloc 3) et appliqué dans Mini Nagios.',
         projets: [{ nom: 'Mini Nagios', url: 'projet/projet_MiniNagios.html' }]
     },
     'Prévention des injections SQL': {
         niveau: 'Débutant',
-        savoir: 'Se protéger des injections SQL, notamment avec des requêtes préparées (PDO).',
+        savoir: 'Utiliser des requêtes préparées avec PDO (paramètres nommés) au lieu de concaténer les saisies dans le SQL, et comprendre pourquoi une injection fonctionne.',
         contexte: 'Vu en cours de cybersécurité (bloc 3) et appliqué dans Mini Nagios.',
         projets: [{ nom: 'Mini Nagios', url: 'projet/projet_MiniNagios.html' }]
     },
     'Journalisation': {
         niveau: 'Débutant',
-        savoir: 'Garder une trace des événements et des actions d\'une application.',
+        savoir: 'Enregistrer en base les événements (connexions, échecs, accès refusés) sans jamais y écrire de secret, et repérer des échecs répétés (force brute).',
         contexte: 'Vu en cours de cybersécurité (bloc 3) et appliqué dans Mini Nagios.',
         projets: [{ nom: 'Mini Nagios', url: 'projet/projet_MiniNagios.html' }]
     },
     'Droits et sécurité': {
         niveau: 'Débutant',
-        savoir: 'Limiter l\'accès aux données et aux fonctions selon les droits de chaque utilisateur.',
+        savoir: 'Appliquer le moindre privilège : comptes PostgreSQL distincts (application, audit) avec des droits limités, et un modèle de droits par fonction, opération et table.',
         contexte: 'Vu en cours de cybersécurité (bloc 3) et appliqué dans Mini Nagios.',
         projets: [{ nom: 'Mini Nagios', url: 'projet/projet_MiniNagios.html' }]
     },
