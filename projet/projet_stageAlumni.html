@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../style/projets.css">
+    <link rel="stylesheet" href="../style/index.css">
+    <title>Site alumni de l'établissement (stage BTS SIO) | Marie-Dominique Dzalamou</title>
+</head>
+<body class="page-projets">
+
+
+    <main class="projet-detail-main">
+
+        <!-- Bouton retour -->
+        <a href="../projets.html" class="projets-retour">← Retour aux projets</a>
+
+        <!-- En-tête du projet -->
+        <div class="projet-detail-header">
+            <span class="projet-detail-cat">💼 Professionnel</span>
+            <h1>Site alumni de l'établissement (stage BTS SIO)</h1>
+            <div class="projet-detail-tags">
+                <span>Django</span>
+                <span>Python</span>
+                <span>PostgreSQL</span>
+                <span>Docker</span>
+            </div>
+        </div>
+
+        <!-- Image de présentation (ajoute image/stage_alumni.png quand tu as une capture) -->
+        <div class="projet-detail-img-wrap">
+            <img src="../image/stage_alumni.png" alt="Aperçu du site alumni" class="projet-detail-img"
+                 onerror="this.style.display='none';this.parentElement.classList.add('no-img')"/>
+        </div>
+
+        <!-- Contenu du projet -->
+        <div class="projet-detail-content">
+
+            <!-- Colonne principale -->
+            <div class="projet-detail-body">
+                <h2>Présentation</h2>
+                <p>Ce projet a été réalisé durant mon stage de seconde année à l'ENC Bessières. L'objectif était de créer le site des anciens élèves (alumni) de l'établissement, développé en interne par une équipe de 6 stagiaires, chacun responsable d'un domaine, avec un professeur qui faisait office de chef de projet technique. Je me suis occupée de la vie du site : blog, articles, fil d'actualité, commentaires et modération.</p>
+
+                <h2>Fonctionnalités</h2>
+                <ul class="projet-detail-list">
+                    <li>Articles et pages libres : écriture avec un éditeur de texte riche (django-prose-editor). L'échappement automatique du HTML a dû être désactivé pour l'éditeur ; le contenu est donc filtré avec nh3, qui ne garde que les balises autorisées, pour se protéger des failles XSS.</li>
+                    <li>Fil d'actualité : publier, modifier et supprimer un post, commenter, signaler un contenu et aimer, avec des gabarits Django (HTML) et un peu de htmx.</li>
+                    <li>Modération via l'administration Django : actions pour retirer un contenu (masqué et non supprimé, avec une trace dans l'historique), liste des signalements triée par nombre de signalements, champs en lecture seule et liste noire de mots interdits modifiable par l'équipe.</li>
+                    <li>Images sécurisées : un formulaire d'administration vérifie la taille et supprime les données EXIF (Pillow).</li>
+                    <li>Une partie de la page d'accueil, en réutilisant les classes CSS d'un autre membre de l'équipe.</li>
+                </ul>
+
+                <h2>Organisation du travail</h2>
+                <p>Le travail se faisait par issues et pull requests sur GitHub : chaque pull request était relue par un autre stagiaire, puis le professeur fusionnait dans main lors de deux séances par semaine. Je résolvais les conflits en fusionnant main dans ma branche. La qualité était contrôlée par des tests automatisés Django, Ruff et GitHub Actions. L'accessibilité (RGAA) et le RGPD ont été pris en compte dans mes choix.</p>
+
+                <h2>Ce que j'ai appris</h2>
+                <p>Ce stage m'a permis de travailler sur un projet d'équipe avec un vrai cycle de revue de code, et de découvrir Django, son interface d'administration et la sécurité des contenus saisis par les utilisateurs. J'ai aussi appris à utiliser les outils de Django et de Python, et parfois ceux créés par les autres membres de l'équipe.</p>
+            </div>
+
+            <!-- Colonne latérale -->
+            <aside class="projet-detail-aside">
+                <div class="projet-aside-block">
+                    <p class="projet-aside-label">📅 Période</p>
+                    <p>Novembre - Décembre 2026</p>
+                </div>
+                <div class="projet-aside-block">
+                    <p class="projet-aside-label">👥 Contexte</p>
+                    <p>Équipe de 6 stagiaires — BTS SIO</p>
+                </div>
+                <div class="projet-aside-block">
+                    <p class="projet-aside-label">🛠️ Technologies</p>
+                    <div class="projet-detail-tags">
+                        <span>Python 3.13</span>
+                        <span>Django</span>
+                        <span>PostgreSQL</span>
+                        <span>Docker Compose</span>
+                        <span>htmx</span>
+                        <span>GitHub Actions</span>
+                    </div>
+                </div>
+            </aside>
+
+        </div>
+
+    </main>
+
+</body>
+</html>

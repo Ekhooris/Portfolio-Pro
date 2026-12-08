@@ -289,7 +289,7 @@
                             <button class="stage-mission-btn" onclick="toggleMission(this)">+ Détail</button>
                         </div>
                         <p class="stage-mission-desc" style="display:none;">
-                            Création des pages du site permettant aux membres d'écrire un article, ainsi que des pages libres, à l'aide d'un éditeur de texte riche (django-prose-editor). Le HTML saisi est nettoyé avec la bibliothèque nh3 pour se protéger des failles XSS.
+                            Création des pages du site permettant aux membres d'écrire un article, ainsi que des pages libres, à l'aide d'un éditeur de texte riche (django-prose-editor). L'éditeur oblige à désactiver l'échappement automatique du HTML de Django : le contenu saisi est donc filtré avec la bibliothèque nh3, qui ne garde que les balises autorisées, pour se protéger des failles XSS.
                         </p>
                     </li>
 
